@@ -1,0 +1,3284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="briefing">
+  <title>English Job Interview Preparation — Slovakia Automotive & Manufacturing (A1)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+      /* Page and surfaces: warm stone-white paper */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --outline-input: #c8c4b8;
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --secondary-soft: #e6f0f3;
+      --tertiary: #785008;
+      --tertiary-soft: #f5e6c4;
+      --error: #b42318;
+      --on-error: #ffffff;
+      --error-soft: #fdecec;
+      /* Semantic */
+      --positive: #1f6f4a;
+      --positive-soft: #e7f4ed;
+      --warning: #9a5b00;
+      --warning-soft: #fdf2dc;
+      /* Focus */
+      --focus: #1f4e5f;
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+      /* Fonts */
+      --font-headline: 'Source Serif 4', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', monospace;
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --badge-radius: 2px;
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.35rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.55rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+    .app-shell {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .app-shell * { min-width: 0; }
+    /* Top Masthead */
+    .masthead {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-top: 3px solid var(--outline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+    }
+    .dossier-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.6875rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--badge-radius);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .masthead-main {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: center;
+    }
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--display-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.08;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      color: var(--secondary);
+      margin: var(--space-xs) 0 0;
+    }
+    .indo-sub {
+      color: var(--on-surface-variant);
+      font-size: 0.9375rem;
+      margin: var(--space-xs) 0 0;
+    }
+    .profile-quick-strip {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md);
+      border-radius: 0 0 var(--rounded) var(--rounded);
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .quick-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      font-size: 0.875rem;
+      border-bottom: 1px solid var(--outline-variant);
+      padding-bottom: var(--space-xs);
+    }
+    .quick-row:last-of-type { border-bottom: 0; padding-bottom: 0; }
+    .quick-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+    .quick-val {
+      font-weight: 600;
+      text-align: right;
+      color: var(--on-surface);
+    }
+    /* Progress bar */
+    .progress-wrap {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+    .progress-track {
+      height: 8px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--secondary);
+      transition: width var(--dur-short) var(--ease-out);
+      width: 0%;
+    }
+    /* Navigation Rail */
+    .module-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-sm);
+    }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-height: 44px;
+      padding: 0.4rem 0.75rem;
+      border: 1px solid transparent;
+      border-radius: var(--rounded);
+      background: transparent;
+      color: var(--on-surface-variant);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-btn:hover {
+      background: var(--surface-container);
+      color: var(--on-surface);
+    }
+    .nav-btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .nav-btn .nav-num {
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      opacity: 0.85;
+    }
+    .nav-btn .nav-check {
+      color: var(--positive);
+      display: inline-flex;
+    }
+    .nav-btn.is-active .nav-check {
+      color: var(--primary-container);
+    }
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 44px;
+      padding: 0.5rem 1rem;
+      border-radius: var(--rounded);
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: 1px solid var(--primary);
+      background: var(--primary);
+      color: var(--on-primary);
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .btn:hover:not(:disabled) {
+      background: var(--secondary);
+      border-color: var(--secondary);
+    }
+    .btn:active:not(:disabled) {
+      transform: translateY(1px);
+    }
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .btn-secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-input);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--surface-container);
+      border-color: var(--outline);
+    }
+    .btn-gold {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--primary-container);
+    }
+    .btn-gold:hover:not(:disabled) {
+      background: var(--tertiary-soft);
+      border-color: var(--tertiary);
+    }
+    .btn-sm {
+      min-height: 36px;
+      padding: 0.35rem 0.7rem;
+      font-size: 0.8125rem;
+    }
+    /* Cards and Panels */
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: 0 0 var(--rounded) var(--rounded);
+    }
+    .callout-note {
+      background: var(--secondary-soft);
+      border-left: 4px solid var(--secondary);
+      padding: var(--space-md);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+    }
+    .callout-warn {
+      background: var(--warning-soft);
+      border-left: 4px solid var(--warning);
+      padding: var(--space-md);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+    }
+    .section-head {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      letter-spacing: var(--heading-tracking);
+      margin: 0 0 var(--space-xs);
+      line-height: 1.15;
+    }
+    .sub-head {
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      color: var(--secondary);
+      margin: 0 0 var(--space-sm);
+    }
+    /* Grids */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: end;
+    }
+    /* Inputs */
+    .field {
+      display: grid;
+      gap: 0.3rem;
+    }
+    .field label {
+      font-weight: 600;
+      font-size: 0.85rem;
+      color: var(--on-surface);
+    }
+    .field .field-hint {
+      font-size: 0.78rem;
+      color: var(--on-surface-variant);
+    }
+    .input, .select, .textarea {
+      width: 100%;
+      padding: 0.55rem 0.75rem;
+      border: 1px solid var(--outline-input);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      min-height: 44px;
+      transition: border-color var(--dur-micro) var(--ease-out);
+    }
+    .select { padding-right: 2rem; }
+    .textarea { min-height: 92px; resize: vertical; line-height: 1.5; }
+    .input:focus, .select:focus, .textarea:focus {
+      border-color: var(--secondary);
+    }
+    /* Bilingual Q&A Cards */
+    .qa-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .qa-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-md);
+      flex-wrap: wrap;
+    }
+    .qa-index {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+      background: var(--surface-container);
+      padding: 0.15rem 0.45rem;
+      border-radius: var(--badge-radius);
+    }
+    .qa-en {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: var(--on-surface);
+      margin: 0.25rem 0 0;
+    }
+    .qa-id {
+      font-size: 0.9rem;
+      color: var(--on-surface-variant);
+      margin: 0.15rem 0 0;
+    }
+    .qa-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+    .answer-drawer {
+      background: var(--surface-container);
+      border-left: 3px solid var(--secondary);
+      padding: var(--space-md);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+      display: grid;
+      gap: 0.35rem;
+    }
+    .answer-en {
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+    .answer-id {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      background: var(--surface-container-low);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.92rem;
+    }
+    th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+      padding: 0.7rem 0.9rem;
+      border-bottom: var(--section-rule);
+      background: var(--surface-container);
+    }
+    td {
+      padding: 0.65rem 0.9rem;
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: 0; }
+    /* Interactive Activities */
+    .activity-box {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-top: 3px solid var(--secondary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .activity-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--outline-variant);
+      padding-bottom: var(--space-sm);
+    }
+    .tag {
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      padding: 0.2rem 0.5rem;
+      border-radius: var(--rounded);
+      background: var(--tertiary-soft);
+      color: var(--tertiary);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .tag-ok {
+      background: var(--positive-soft);
+      color: var(--positive);
+    }
+    .tag-warn {
+      background: var(--warning-soft);
+      color: var(--warning);
+    }
+    /* Matching Grid */
+    .match-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-md);
+    }
+    .match-col {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .match-item {
+      text-align: left;
+      padding: 0.65rem 0.85rem;
+      min-height: 44px;
+      border: 1px solid var(--outline-input);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .match-item:hover:not(:disabled) {
+      background: var(--surface-container);
+    }
+    .match-item.is-selected {
+      border-color: var(--secondary);
+      background: var(--secondary-soft);
+      font-weight: 600;
+    }
+    .match-item.is-matched {
+      border-color: var(--positive);
+      background: var(--positive-soft);
+      color: var(--positive);
+      cursor: default;
+    }
+    .match-item.is-wrong {
+      border-color: var(--error);
+      background: var(--error-soft);
+    }
+    /* Word Chips */
+    .chip-bank, .chip-zone {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      min-height: 48px;
+      padding: var(--space-sm);
+      border-radius: var(--rounded);
+      border: 1px dashed var(--outline-input);
+      background: var(--background);
+    }
+    .chip-zone {
+      border-style: solid;
+      background: var(--surface-container-low);
+    }
+    .word-chip {
+      padding: 0.4rem 0.75rem;
+      min-height: 36px;
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-input);
+      background: var(--surface-container);
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .word-chip:hover:not(:disabled) {
+      background: var(--surface-container-high);
+      border-color: var(--outline);
+    }
+    .word-chip.in-zone {
+      background: var(--secondary-soft);
+      border-color: var(--secondary);
+      color: var(--secondary);
+    }
+    /* Choice Options */
+    .choice-list {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .choice-btn {
+      text-align: left;
+      padding: 0.65rem 0.9rem;
+      min-height: 44px;
+      border: 1px solid var(--outline-input);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .choice-btn:hover:not(:disabled) {
+      background: var(--surface-container);
+    }
+    .choice-btn.is-correct {
+      background: var(--positive-soft);
+      border-color: var(--positive);
+      color: var(--positive);
+      font-weight: 600;
+    }
+    .choice-btn.is-wrong {
+      background: var(--error-soft);
+      border-color: var(--error);
+      color: var(--error);
+    }
+    .feedback-banner {
+      padding: 0.65rem 0.9rem;
+      border-radius: var(--rounded);
+      font-size: 0.9rem;
+      font-weight: 500;
+      display: none;
+    }
+    .feedback-banner.is-visible { display: block; }
+    .feedback-banner.ok { background: var(--positive-soft); color: var(--positive); border-left: 3px solid var(--positive); }
+    .feedback-banner.warn { background: var(--warning-soft); color: var(--warning); border-left: 3px solid var(--warning); }
+    .feedback-banner.err { background: var(--error-soft); color: var(--error); border-left: 3px solid var(--error); }
+    /* SVG Illustration helpers */
+    .illus-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+    }
+    .svg-stroke-ink { stroke: var(--on-surface); fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .svg-stroke-sec { stroke: var(--secondary); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .svg-fill-gold { fill: var(--primary-container); }
+    .svg-fill-stone { fill: var(--surface-container); }
+    .svg-fill-slate { fill: var(--secondary-soft); }
+    /* Mock Interview Stage */
+    .mock-stage {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.9fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .interviewer-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-top: 3px solid var(--outline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .q-nav-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+      gap: 0.35rem;
+    }
+    .q-dot {
+      height: 36px;
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-input);
+      background: var(--surface-container-low);
+      font-family: var(--font-label);
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+    .q-dot.is-current {
+      border-color: var(--outline);
+      background: var(--primary-container);
+      font-weight: 700;
+    }
+    .q-dot.is-good {
+      background: var(--positive-soft);
+      border-color: var(--positive);
+      color: var(--positive);
+    }
+    .q-dot.is-practice {
+      background: var(--warning-soft);
+      border-color: var(--warning);
+      color: var(--warning);
+    }
+    /* Timeline visual */
+    .timeline-bar {
+      display: grid;
+      gap: var(--space-sm);
+      padding: var(--space-md);
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+    }
+    .tl-item {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .tl-years {
+      font-family: var(--font-label);
+      font-size: 0.8rem;
+      color: var(--secondary);
+      font-weight: 600;
+    }
+    .tl-track {
+      padding: 0.5rem 0.75rem;
+      border-radius: var(--rounded);
+      background: var(--surface-container);
+      border-left: 4px solid var(--secondary);
+    }
+    .tl-track.past { border-left-color: var(--tertiary); background: var(--tertiary-soft); }
+    /* Homework Checklist */
+    .hw-row {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      padding: 0.75rem;
+      border-bottom: 1px solid var(--outline-variant);
+      cursor: pointer;
+    }
+    .hw-row:last-child { border-bottom: 0; }
+    .hw-row input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--secondary);
+      cursor: pointer;
+    }
+    .footer-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      padding-top: var(--space-md);
+      border-top: var(--section-rule);
+    }
+    .hidden { display: none !important; }
+    /* Module container queries */
+    .card-wrapper { container-type: inline-size; }
+    @container (max-width: 520px) {
+      .match-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 860px) {
+      .masthead-main, .two-col, .mock-stage {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .app-shell { padding: var(--space-sm); gap: var(--space-md); }
+      .masthead, .figure-card, .activity-box, .interviewer-card { padding: var(--space-md); }
+      .match-grid { grid-template-columns: 1fr; }
+      .tl-item { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .module-nav, .btn, .qa-actions, #profile-drawer, .footer-nav { display: none !important; }
+      body, .app-shell { background: var(--surface-container-low); padding: 0; }
+      .figure-card, .qa-card { break-inside: avoid; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- TOP MASTHEAD -->
+    <header class="masthead">
+      <div class="dossier-bar">
+        <div class="dossier-left">
+          <span class="dossier-pill">A1 DOSSIER</span>
+          <span class="dossier-meta">SLOVAKIA · AUTOMOTIVE &amp; MANUFACTURING · EN / ID</span>
+        </div>
+        <div class="dossier-left">
+          <button type="button" class="btn btn-secondary btn-sm" onclick="toggleSpeechSpeed()" id="speed-toggle-btn">
+            <i data-lucide="volume-2" aria-hidden="true" style="width:16px;height:16px;"></i>
+            Audio: Normal (0.9x)
+          </button>
+          <button type="button" class="btn btn-secondary btn-sm" onclick="toggleProfileDrawer()">
+            <i data-lucide="user-cog" aria-hidden="true" style="width:16px;height:16px;"></i>
+            Edit Profile / Profil
+          </button>
+        </div>
+      </div>
+      <div class="masthead-main">
+        <div>
+          <h1 class="title">ENGLISH JOB INTERVIEW PREPARATION</h1>
+          <p class="standfirst">Prepare for Your Job Interview in Slovakia</p>
+          <p class="indo-sub">Belajar dan berlatih menjawab pertanyaan wawancara kerja dalam bahasa Inggris (Level A1 — Industri Otomotif &amp; Manufaktur).</p>
+        </div>
+        <div class="profile-quick-strip">
+          <div class="quick-row">
+            <span class="quick-label">Learner / Nama</span>
+            <span class="quick-val" id="hdr-name">Not set (Klik Edit Profil)</span>
+          </div>
+          <div class="quick-row">
+            <span class="quick-label">Company / Perusahaan</span>
+            <span class="quick-val" id="hdr-company">Lear Corporation</span>
+          </div>
+          <div class="quick-row">
+            <span class="quick-label">Position / Posisi</span>
+            <span class="quick-val" id="hdr-position">Assembly Worker</span>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-header">
+              <span>Learning Progress</span>
+              <span id="hdr-progress-pct">0%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="hdr-progress-bar"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- EDITABLE PROFILE PANEL (collapsible) -->
+      <section id="profile-drawer" class="aside-box hidden" aria-label="Learner Profile Editor">
+        <div class="dossier-bar" style="margin-bottom: var(--space-md);">
+          <div class="dossier-left">
+            <span class="dossier-pill">PERSONAL DATA</span>
+            <span class="dossier-meta">Data Pribadi Asli Anda (Bukan Data Contoh)</span>
+          </div>
+          <div class="dossier-left">
+            <button type="button" class="btn btn-gold btn-sm" onclick="loadSampleProfile()">
+              Load Sample (Contoh: Achmad Sofian)
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="clearProfileToBlank()">
+              Clear / Kosongkan
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="toggleProfileDrawer()">
+              Close / Tutup
+            </button>
+          </div>
+        </div>
+        <div class="callout-warn" style="margin-bottom: var(--space-md);">
+          <strong>Penting (Aturan Kejujuran Data):</strong> Semua jawaban contoh di kursus ini otomatis menyesuaikan data di bawah. Pastikan Anda mengisi <strong>nama, pengalaman kerja, pendidikan, tinggi badan, perusahaan tujuan (Lear / Stellantis), dan gaji asli Anda</strong>. Jangan menghafal data contoh orang lain saat wawancara nyata!
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="prof-name">Full Name / Nama Lengkap</label>
+            <input class="input" id="prof-name" type="text" placeholder="e.g. Budi Santoso" oninput="updateProfileField('name', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-age">Age / Umur</label>
+            <input class="input" id="prof-age" type="number" min="18" max="65" placeholder="e.g. 28" oninput="updateProfileField('age', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-height">Height (cm) / Tinggi Badan</label>
+            <input class="input" id="prof-height" type="number" min="130" max="220" placeholder="e.g. 170" oninput="updateProfileField('height', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-marital">Marital Status / Status Nikah</label>
+            <select class="select" id="prof-marital" onchange="updateProfileField('marital', this.value)">
+              <option value="married">Yes, I am married (Sudah menikah)</option>
+              <option value="single">No, I am not married (Belum menikah)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="prof-children">Children / Anak</label>
+            <select class="select" id="prof-children" onchange="updateProfileField('children', this.value)">
+              <option value="none">No, I do not have children (Belum punya anak)</option>
+              <option value="son_daughter">Yes, I have a son and a daughter</option>
+              <option value="yes_one">Yes, I have one child</option>
+              <option value="yes_two">Yes, I have two children</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="prof-education">Education / Pendidikan Terakhir</label>
+            <input class="input" id="prof-education" type="text" placeholder="e.g. Vocational High School in Automotive" oninput="updateProfileField('education', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-company">Target Company / Perusahaan Tujuan</label>
+            <select class="select" id="prof-company" onchange="updateProfileField('company', this.value)">
+              <option value="Lear Corporation">Lear Corporation (Car Seats)</option>
+              <option value="Stellantis">Stellantis (Peugeot, Citroën, Opel)</option>
+              <option value="Other Manufacturing">Other Automotive / Factory</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="prof-position">Target Job Position / Posisi</label>
+            <input class="input" id="prof-position" type="text" placeholder="e.g. Assembly Worker" oninput="updateProfileField('position', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-prev-company">Previous Company / Perusahaan Lama</label>
+            <input class="input" id="prof-prev-company" type="text" placeholder="e.g. Honda Pacific" oninput="updateProfileField('prevCompany', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-prev-job">Previous Job / Pekerjaan Lama</label>
+            <input class="input" id="prof-prev-job" type="text" placeholder="e.g. mechanic assistant" oninput="updateProfileField('prevJob', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-prev-years">Years There / Lama Bekerja (Tahun)</label>
+            <input class="input" id="prof-prev-years" type="text" placeholder="e.g. five" oninput="updateProfileField('prevYears', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-prev-dates">Employment Dates / Tahun Kerja</label>
+            <input class="input" id="prof-prev-dates" type="text" placeholder="e.g. 2018 to 2023" oninput="updateProfileField('prevDates', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-curr-status">Currently Working? / Masih Bekerja?</label>
+            <select class="select" id="prof-curr-status" onchange="updateProfileField('currStatus', this.value)">
+              <option value="yes">Yes, I am currently working</option>
+              <option value="no">No, I am not working now</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="prof-curr-company">Current Company / Perusahaan Sekarang</label>
+            <input class="input" id="prof-curr-company" type="text" placeholder="e.g. PT Jaya Motor" oninput="updateProfileField('currCompany', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-curr-job">Current Job / Pekerjaan Sekarang</label>
+            <input class="input" id="prof-curr-job" type="text" placeholder="e.g. mechanic assistant" oninput="updateProfileField('currJob', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-curr-years">Current Duration / Lama Kerja Sekarang</label>
+            <input class="input" id="prof-curr-years" type="text" placeholder="e.g. two years" oninput="updateProfileField('currYears', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-prev-salary">Previous Salary / Gaji Sebelumnya</label>
+            <input class="input" id="prof-prev-salary" type="text" placeholder="e.g. 3 million rupiah per month (around 150 euros)" oninput="updateProfileField('prevSalary', this.value)">
+          </div>
+          <div class="field">
+            <label for="prof-exp-salary">Expected Salary / Ekspektasi Gaji</label>
+            <input class="input" id="prof-exp-salary" type="text" placeholder="e.g. 1,000 euros per month" oninput="updateProfileField('expSalary', this.value)">
+          </div>
+        </div>
+      </section>
+    </header>
+    <!-- MODULE NAVIGATION -->
+    <nav class="module-nav" aria-label="Course Modules" id="module-nav"></nav>
+    <!-- MAIN WORKSPACE -->
+    <main id="workspace"></main>
+  </div>
+  <api-shim></api-shim>
+  <script>
+    // =========================================================================
+    // STATE & DEFAULTS
+    // =========================================================================
+    const DEFAULT_PROFILE = {
+      name: ``,
+      age: ``,
+      height: ``,
+      marital: `married`,
+      children: `none`,
+      education: ``,
+      company: `Lear Corporation`,
+      position: `Assembly Worker`,
+      prevCompany: ``,
+      prevJob: ``,
+      prevYears: ``,
+      prevDates: ``,
+      currStatus: `yes`,
+      currCompany: ``,
+      currJob: ``,
+      currYears: ``,
+      prevSalary: ``,
+      expSalary: ``
+    };
+    const SAMPLE_PROFILE = {
+      name: `Achmad Sofian`,
+      age: `29`,
+      height: `170`,
+      marital: `married`,
+      children: `son_daughter`,
+      education: `Bachelor's degree in Informatics Engineering`,
+      company: `Lear Corporation`,
+      position: `Assembly Worker`,
+      prevCompany: `Honda Pacific`,
+      prevJob: `mechanic assistant`,
+      prevYears: `five`,
+      prevDates: `2018 to 2023`,
+      currStatus: `no`,
+      currCompany: `Honda Pacific`,
+      currJob: `mechanic assistant`,
+      currYears: `two years`,
+      prevSalary: `3 million rupiah per month, around 150 euros`,
+      expSalary: `1,000 euros per month`
+    };
+    let appState = {
+      currentView: `home`,
+      speechSlow: false,
+      profile: Object.assign({}, DEFAULT_PROFILE),
+      completedActivities: {},
+      activityScores: {},
+      practicedQuestions: {},
+      flaggedQuestions: {},
+      flashcards: {},
+      mockSession: {
+        mode: `full`,
+        index: 0,
+        hideIndo: false,
+        answers: {},
+        evaluations: {}
+      },
+      homework: {},
+      workHistoryText: ``
+    };
+    // =========================================================================
+    // PERSISTENCE HELPERS (notebookAppApi)
+    // =========================================================================
+    async function saveAppState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState(appState);
+        }
+      } catch (e) {
+        // Ignore transient save errors in preview
+      }
+      updateHeaderSummary();
+    }
+    async function loadInitialState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            appState = Object.assign({}, appState, saved);
+            appState.profile = Object.assign({}, DEFAULT_PROFILE, saved.profile || {});
+            appState.mockSession = Object.assign(
+              { mode: `full`, index: 0, hideIndo: false, answers: {}, evaluations: {} },
+              saved.mockSession || {}
+            );
+          }
+        }
+      } catch (e) {
+        // Fresh state
+      }
+    }
+    // =========================================================================
+    // PROFILE INTERPOLATION HELPERS
+    // =========================================================================
+    function pVal(key, fallback) {
+      const v = (appState.profile && appState.profile[key]) ? String(appState.profile[key]).trim() : ``;
+      return v.length > 0 ? v : fallback;
+    }
+    function getPersonalizedAnswers() {
+      const name = pVal(`name`, `[Your Name]`);
+      const age = pVal(`age`, `[Your Age]`);
+      const height = pVal(`height`, `[170]`);
+      const edu = pVal(`education`, `[Your Education]`);
+      const comp = pVal(`company`, `Lear Corporation`);
+      const prevComp = pVal(`prevCompany`, `[Previous Company]`);
+      const prevJob = pVal(`prevJob`, `[previous job]`);
+      const prevYears = pVal(`prevYears`, `[X]`);
+      const prevDates = pVal(`prevDates`, `[20XX to 20XX]`);
+      const currComp = pVal(`currCompany`, `[Current Company]`);
+      const currJob = pVal(`currJob`, `[current job]`);
+      const currYears = pVal(`currYears`, `[X years]`);
+      const prevSal = pVal(`prevSalary`, `[3 million rupiah per month, around 150 euros]`);
+      const expSal = pVal(`expSalary`, `[1,000 euros per month]`);
+      const maritalEn = appState.profile.marital === `single` ? `No, I am not married.` : `Yes, I am married.`;
+      const maritalId = appState.profile.marital === `single` ? `Tidak, saya belum menikah.` : `Ya, saya sudah menikah.`;
+      let childEn = `No, I do not have children.`;
+      let childId = `Tidak, saya belum memiliki anak.`;
+      if (appState.profile.children === `son_daughter`) {
+        childEn = `Yes, I have a son and a daughter.`;
+        childId = `Ya, saya memiliki satu anak laki-laki dan satu anak perempuan.`;
+      } else if (appState.profile.children === `yes_one`) {
+        childEn = `Yes, I have one child.`;
+        childId = `Ya, saya memiliki satu anak.`;
+      } else if (appState.profile.children === `yes_two`) {
+        childEn = `Yes, I have two children.`;
+        childId = `Ya, saya memiliki dua anak.`;
+      }
+      const companyKnowEn = comp === `Stellantis`
+        ? `Stellantis makes cars under different brands, such as Peugeot, Citroën, and Opel. My job is to assemble car parts, check the products, and follow safety rules.`
+        : `Lear makes car seats. My job is to assemble car seat parts, check the quality, and follow safety rules.`;
+      const companyKnowId = comp === `Stellantis`
+        ? `Stellantis memproduksi mobil dengan berbagai merek, seperti Peugeot, Citroën, dan Opel. Tugas saya adalah merakit komponen mobil, memeriksa produk, dan mengikuti aturan keselamatan.`
+        : `Lear memproduksi jok mobil. Tugas saya adalah merakit bagian-bagian jok mobil, memeriksa kualitas, dan mengikuti aturan keselamatan.`;
+      const currWorkingEn = appState.profile.currStatus === `yes`
+        ? `Yes, I am currently working at ${currComp} as a ${currJob}.`
+        : `No, I am not working now. My previous job was at ${prevComp}.`;
+      const currWorkingId = appState.profile.currStatus === `yes`
+        ? `Ya, saat ini saya bekerja di ${currComp} sebagai ${currJob}.`
+        : `Saya sedang tidak bekerja sekarang. Pekerjaan saya sebelumnya adalah di ${prevComp}.`;
+      return {
+        name, age, height, edu, comp, prevComp, prevJob, prevYears, prevDates,
+        currComp, currJob, currYears, prevSal, expSal,
+        maritalEn, maritalId, childEn, childId,
+        companyKnowEn, companyKnowId, currWorkingEn, currWorkingId
+      };
+    }
+    // =========================================================================
+    // COURSE METADATA & CURRICULUM
+    // =========================================================================
+    const MODULES = [
+      { id: `home`, num: `00`, title: `Dashboard`, idTitle: `Beranda` },
+      { id: `m1`, num: `01`, title: `Introducing Yourself`, idTitle: `Perkenalan Diri` },
+      { id: `m2`, num: `02`, title: `Work Experience`, idTitle: `Pengalaman Kerja` },
+      { id: `m3`, num: `03`, title: `Company & Job`, idTitle: `Perusahaan & Tugas` },
+      { id: `m4`, num: `04`, title: `Job Readiness`, idTitle: `Kesiapan Kerja` },
+      { id: `m5`, num: `05`, title: `Salary & Slovakia`, idTitle: `Gaji & Slovakia` },
+      { id: `m6`, num: `06`, title: `Useful Expressions`, idTitle: `Ungkapan Penting` },
+      { id: `m7`, num: `07`, title: `Speaking Practice`, idTitle: `Latihan Bicara` },
+      { id: `m8`, num: `08`, title: `Mock Interview`, idTitle: `Simulasi (40 Soal)` },
+      { id: `m9`, num: `09`, title: `Review & Homework`, idTitle: `PR & Ringkasan` }
+    ];
+    const MOCK_QUESTIONS = [
+      { id: `mq1`, mod: `m1`, en: `Good morning. Can you tell me about yourself?`, id: `Selamat pagi. Bisakah Anda menceritakan tentang diri Anda?`, key: `intro` },
+      { id: `mq2`, mod: `m1`, en: `Where are you from?`, id: `Anda berasal dari mana?`, key: `origin` },
+      { id: `mq3`, mod: `m1`, en: `How old are you?`, id: `Berapa umur Anda?`, key: `age` },
+      { id: `mq4`, mod: `m1`, en: `Are you married?`, id: `Apakah Anda sudah menikah?`, key: `marital` },
+      { id: `mq5`, mod: `m1`, en: `Do you have children?`, id: `Apakah Anda memiliki anak?`, key: `children` },
+      { id: `mq6`, mod: `m1`, en: `Is your family supportive of your decision to work abroad?`, id: `Apakah keluarga Anda mendukung keputusan Anda untuk bekerja di luar negeri?`, key: `family_support` },
+      { id: `mq7`, mod: `m1`, en: `What is your educational background?`, id: `Apa latar belakang pendidikan Anda?`, key: `education` },
+      { id: `mq8`, mod: `m2`, en: `Where did you work before?`, id: `Di mana Anda bekerja sebelumnya?`, key: `prev_company` },
+      { id: `mq9`, mod: `m2`, en: `What was your previous job?`, id: `Apa pekerjaan Anda sebelumnya?`, key: `prev_job` },
+      { id: `mq10`, mod: `m2`, en: `How long did you work there?`, id: `Berapa lama Anda bekerja di sana?`, key: `prev_duration` },
+      { id: `mq11`, mod: `m2`, en: `When did you work there?`, id: `Kapan Anda bekerja di sana?`, key: `prev_dates` },
+      { id: `mq12`, mod: `m2`, en: `Do you have other work experience?`, id: `Apakah Anda memiliki pengalaman kerja lainnya?`, key: `other_exp` },
+      { id: `mq13`, mod: `m2`, en: `Where do you work now?`, id: `Di mana Anda bekerja sekarang?`, key: `curr_company` },
+      { id: `mq14`, mod: `m2`, en: `What is your current job?`, id: `Apa pekerjaan Anda sekarang?`, key: `curr_job` },
+      { id: `mq15`, mod: `m2`, en: `What do you do at your current job?`, id: `Apa yang Anda lakukan di pekerjaan sekarang?`, key: `curr_tasks` },
+      { id: `mq16`, mod: `m2`, en: `How long have you worked there?`, id: `Sudah berapa lama Anda bekerja di sana?`, key: `curr_duration` },
+      { id: `mq17`, mod: `m2`, en: `Are you still working there?`, id: `Apakah Anda masih bekerja di sana?`, key: `still_working` },
+      { id: `mq18`, mod: `m2`, en: `Can you describe your previous work experience?`, id: `Bisakah Anda menjelaskan pengalaman kerja Anda sebelumnya?`, key: `describe_work` },
+      { id: `mq19`, mod: `m3`, en: `What were your main responsibilities?`, id: `Apa saja tanggung jawab utama Anda?`, key: `responsibilities` },
+      { id: `mq20`, mod: `m3`, en: `What tools do you use at work?`, id: `Alat apa saja yang Anda gunakan saat bekerja?`, key: `tools` },
+      { id: `mq21`, mod: `m3`, en: `What do you know about our company?`, id: `Apa yang Anda ketahui tentang perusahaan kami?`, key: `company_know` },
+      { id: `mq22`, mod: `m3`, en: `What do you know about this job?`, id: `Apa yang Anda ketahui tentang pekerjaan ini?`, key: `job_know` },
+      { id: `mq23`, mod: `m5`, en: `Why do you want to work in Slovakia?`, id: `Mengapa Anda ingin bekerja di Slovakia?`, key: `why_slovakia` },
+      { id: `mq24`, mod: `m5`, en: `Why do you want to work abroad?`, id: `Mengapa Anda ingin bekerja di luar negeri?`, key: `why_abroad` },
+      { id: `mq25`, mod: `m4`, en: `Have you ever worked in shifts or as a production worker or assembly worker?`, id: `Apakah Anda pernah bekerja sistem shift atau sebagai pekerja produksi/perakitan?`, key: `shifts_exp` },
+      { id: `mq26`, mod: `m4`, en: `Can you work under pressure?`, id: `Apakah Anda bisa bekerja di bawah tekanan?`, key: `pressure` },
+      { id: `mq27`, mod: `m4`, en: `Can you stand for a long time?`, id: `Apakah Anda bisa berdiri dalam waktu lama?`, key: `stand` },
+      { id: `mq28`, mod: `m4`, en: `Are you willing to work overtime?`, id: `Apakah Anda bersedia bekerja lembur?`, key: `overtime` },
+      { id: `mq29`, mod: `m4`, en: `Can you work 48 hours per week?`, id: `Apakah Anda bisa bekerja 48 jam per minggu?`, key: `hours_48` },
+      { id: `mq30`, mod: `m4`, en: `Are you willing to learn new things?`, id: `Apakah Anda bersedia mempelajari hal-hal baru?`, key: `learn_new` },
+      { id: `mq31`, mod: `m4`, en: `Can you work in a team?`, id: `Apakah Anda bisa bekerja dalam tim?`, key: `teamwork` },
+      { id: `mq32`, mod: `m4`, en: `Are you willing to follow company rules?`, id: `Apakah Anda bersedia mengikuti peraturan perusahaan?`, key: `rules` },
+      { id: `mq33`, mod: `m4`, en: `Do you have experience in food production?`, id: `Apakah Anda memiliki pengalaman di bidang produksi makanan?`, key: `food_prod` },
+      { id: `mq34`, mod: `m4`, en: `Can you work in a cold room?`, id: `Apakah Anda bisa bekerja di ruangan dingin?`, key: `cold_room` },
+      { id: `mq35`, mod: `m5`, en: `How much salary did you get in Indonesia?`, id: `Berapa gaji yang Anda dapatkan di Indonesia?`, key: `prev_salary` },
+      { id: `mq36`, mod: `m5`, en: `What is your salary expectation?`, id: `Berapa ekspektasi gaji Anda?`, key: `exp_salary` },
+      { id: `mq37`, mod: `m5`, en: `How long do you want to stay in Slovakia? If the company needs you longer, are you willing to stay?`, id: `Berapa lama Anda ingin tinggal di Slovakia? Jika perusahaan membutuhkan lebih lama, apakah Anda bersedia?`, key: `stay_duration` },
+      { id: `mq38`, mod: `m5`, en: `How tall are you?`, id: `Berapa tinggi badan Anda?`, key: `height` },
+      { id: `mq39`, mod: `m6`, en: `Will you pray during work hours?`, id: `Apakah Anda akan berdoa/salat selama jam kerja?`, key: `pray` },
+      { id: `mq40`, mod: `m6`, en: `Do you have any questions for us?`, id: `Apakah Anda memiliki pertanyaan untuk kami?`, key: `any_questions` }
+    ];
+    const QUICK_INTERVIEW_INDICES = [0, 1, 2, 7, 8, 9, 12, 19, 20, 22, 25, 35];
+    // =========================================================================
+    // AUDIO SYNTHESIS (Web Speech API)
+    // =========================================================================
+    function speakText(text, forceSlow) {
+      if (!(`speechSynthesis` in window)) {
+        showToastMessage(`Audio suara (Text-to-Speech) tidak didukung oleh browser ini. Silakan baca teks dengan suara keras.`);
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = `en-US`;
+      utter.rate = (forceSlow || appState.speechSlow) ? 0.72 : 0.92;
+      utter.pitch = 1.0;
+      const voices = window.speechSynthesis.getVoices();
+      const enVoice = voices.find(v => v.lang && v.lang.startsWith(`en`));
+      if (enVoice) utter.voice = enVoice;
+      window.speechSynthesis.speak(utter);
+    }
+    function stopSpeech() {
+      if (`speechSynthesis` in window) window.speechSynthesis.cancel();
+    }
+    function toggleSpeechSpeed() {
+      appState.speechSlow = !appState.speechSlow;
+      const btn = document.getElementById(`speed-toggle-btn`);
+      if (btn) {
+        btn.innerHTML = `<i data-lucide="volume-2" aria-hidden="true" style="width:16px;height:16px;"></i> Audio: ${appState.speechSlow ? `Slow (0.7x)` : `Normal (0.9x)`}`;
+        refreshIcons();
+      }
+      saveAppState();
+    }
+    function showToastMessage(msg) {
+      const box = document.getElementById(`global-toast`);
+      if (!box) return;
+      box.textContent = msg;
+      box.classList.add(`is-visible`, `warn`);
+      setTimeout(() => box.classList.remove(`is-visible`), 4500);
+    }
+    // =========================================================================
+    // NAVIGATION & HEADER UPDATES
+    // =========================================================================
+    function navigateTo(viewId) {
+      stopSpeech();
+      appState.currentView = viewId;
+      saveAppState();
+      renderNavigation();
+      renderWorkspace();
+      window.scrollTo({ top: 0, behavior: `smooth` });
+    }
+    function toggleProfileDrawer() {
+      const drawer = document.getElementById(`profile-drawer`);
+      if (!drawer) return;
+      drawer.classList.toggle(`hidden`);
+      syncProfileInputs();
+    }
+    function syncProfileInputs() {
+      const map = {
+        'prof-name': `name`,
+        'prof-age': `age`,
+        'prof-height': `height`,
+        'prof-marital': `marital`,
+        'prof-children': `children`,
+        'prof-education': `education`,
+        'prof-company': `company`,
+        'prof-position': `position`,
+        'prof-prev-company': `prevCompany`,
+        'prof-prev-job': `prevJob`,
+        'prof-prev-years': `prevYears`,
+        'prof-prev-dates': `prevDates`,
+        'prof-curr-status': `currStatus`,
+        'prof-curr-company': `currCompany`,
+        'prof-curr-job': `currJob`,
+        'prof-curr-years': `currYears`,
+        'prof-prev-salary': `prevSalary`,
+        'prof-exp-salary': `expSalary`
+      };
+      for (const id in map) {
+        const el = document.getElementById(id);
+        if (el) el.value = appState.profile[map[id]] || ``;
+      }
+    }
+    function updateProfileField(field, value) {
+      appState.profile[field] = value;
+      saveAppState();
+      // Refresh dynamic answers if viewing a module
+      if (appState.currentView !== `home`) {
+        renderWorkspace();
+      }
+    }
+    function loadSampleProfile() {
+      appState.profile = Object.assign({}, SAMPLE_PROFILE);
+      syncProfileInputs();
+      saveAppState();
+      renderWorkspace();
+    }
+    function clearProfileToBlank() {
+      appState.profile = Object.assign({}, DEFAULT_PROFILE);
+      syncProfileInputs();
+      saveAppState();
+      renderWorkspace();
+    }
+    function selectTargetCompany(company) {
+      appState.profile.company = company;
+      syncProfileInputs();
+      saveAppState();
+      renderWorkspace();
+    }
+    function calculateOverallProgress() {
+      const totalActivities = 18; // tracked across modules 1-7
+      const doneAct = Object.keys(appState.completedActivities).filter(k => appState.completedActivities[k]).length;
+      const mockDone = Object.keys(appState.mockSession.evaluations || {}).length;
+      const hwDone = Object.keys(appState.homework).filter(k => appState.homework[k]).length;
+      const totalItems = totalActivities + 10 + 6; // weight mock (10 pts cap) + hw (6)
+      const score = Math.min(totalActivities, doneAct) + Math.min(10, Math.round(mockDone / 4)) + Math.min(6, hwDone);
+      return Math.min(100, Math.round((score / totalItems) * 100));
+    }
+    function updateHeaderSummary() {
+      const p = appState.profile;
+      const nameEl = document.getElementById(`hdr-name`);
+      const compEl = document.getElementById(`hdr-company`);
+      const posEl = document.getElementById(`hdr-position`);
+      const pctEl = document.getElementById(`hdr-progress-pct`);
+      const barEl = document.getElementById(`hdr-progress-bar`);
+      if (nameEl) nameEl.textContent = p.name && p.name.trim() ? p.name : `Not set (Klik Edit Profil)`;
+      if (compEl) compEl.textContent = p.company || `Lear Corporation`;
+      if (posEl) posEl.textContent = p.position || `Assembly Worker`;
+      const pct = calculateOverallProgress();
+      if (pctEl) pctEl.textContent = `${pct}%`;
+      if (barEl) barEl.style.width = `${pct}%`;
+    }
+    function isModuleStartedOrDone(modId) {
+      return Object.keys(appState.completedActivities).some(k => k.startsWith(modId + `_`) && appState.completedActivities[k]);
+    }
+    function renderNavigation() {
+      const nav = document.getElementById(`module-nav`);
+      if (!nav) return;
+      nav.innerHTML = MODULES.map(m => {
+        const active = appState.currentView === m.id ? `is-active` : ``;
+        const done = isModuleStartedOrDone(m.id) || (m.id === `m8` && Object.keys(appState.mockSession.evaluations || {}).length >= 10);
+        return `<button type="button" class="nav-btn ${active}" onclick="navigateTo('${m.id}')">
+          <span class="nav-num">${m.num}</span>
+          <span>${m.title}</span>
+          ${done ? `<span class="nav-check" aria-label="Completed"><i data-lucide="check-circle-2" aria-hidden="true" style="width:14px;height:14px;"></i></span>` : ``}
+        </button>`;
+      }).join(``);
+      refreshIcons();
+    }
+    function refreshIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+    // =========================================================================
+    // REUSABLE BILINGUAL Q&A CARD RENDERER
+    // =========================================================================
+    function renderQACard(qId, numLabel, enQ, idQ, enAns, idAns, noteId) {
+      const safeSpeechQ = enQ.replace(/`/g, ``);
+      const safeSpeechA = enAns.replace(/`/g, ``);
+      const isPracticed = !!appState.practicedQuestions[qId];
+      const isFlagged = !!appState.flaggedQuestions[qId];
+      return `
+        <article class="qa-card">
+          <div class="qa-top">
+            <div>
+              <span class="qa-index">${numLabel}</span>
+              <h3 class="qa-en">${escapeHtml(enQ)}</h3>
+              <p class="qa-id">Artinya: ${escapeHtml(idQ)}</p>
+            </div>
+            <div class="qa-actions">
+              <button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`${safeSpeechQ.replace(/"/g, '&quot;')}\`, false)">
+                <i data-lucide="volume-2" aria-hidden="true" style="width:15px;height:15px;"></i> Listen Q
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="revealAnswer('${qId}')">
+                <i data-lucide="eye" aria-hidden="true" style="width:15px;height:15px;"></i> Suggested Answer
+              </button>
+              <button type="button" class="btn btn-sm ${isPracticed ? `btn-gold` : `btn-secondary`}" onclick="markQuestionPracticed('${qId}')">
+                <i data-lucide="check" aria-hidden="true" style="width:15px;height:15px;"></i> ${isPracticed ? `Practiced` : `Mark Done`}
+              </button>
+              <button type="button" class="btn btn-sm ${isFlagged ? `btn-gold` : `btn-secondary`}" onclick="flagForReview('${qId}')" title="Tandai untuk diulang nanti">
+                <i data-lucide="bookmark" aria-hidden="true" style="width:15px;height:15px;"></i> ${isFlagged ? `Flagged` : `Review`}
+              </button>
+            </div>
+          </div>
+          <div id="ans-${qId}" class="answer-drawer hidden">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+              <span class="dossier-meta">Suggested Answer (Jawaban Contoh)</span>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`${safeSpeechA.replace(/"/g, '&quot;')}\`, false)">
+                <i data-lucide="volume-2" aria-hidden="true" style="width:14px;height:14px;"></i> Listen Answer
+              </button>
+            </div>
+            <div class="answer-en">"${escapeHtml(enAns)}"</div>
+            <div class="answer-id">Artinya: "${escapeHtml(idAns)}"</div>
+            ${noteId ? `<div class="answer-id" style="margin-top:0.25rem;color:var(--secondary);"><strong>Catatan:</strong> ${escapeHtml(noteId)}</div>` : ``}
+          </div>
+        </article>
+      `;
+    }
+    function revealAnswer(qId) {
+      const el = document.getElementById(`ans-${qId}`);
+      if (el) el.classList.toggle(`hidden`);
+    }
+    function markQuestionPracticed(qId) {
+      appState.practicedQuestions[qId] = !appState.practicedQuestions[qId];
+      saveAppState();
+      renderWorkspace();
+    }
+    function flagForReview(qId) {
+      appState.flaggedQuestions[qId] = !appState.flaggedQuestions[qId];
+      saveAppState();
+      renderWorkspace();
+    }
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`);
+    }
+    // =========================================================================
+    // INTERACTIVE ENGINE 1: MATCHING PAIRS
+    // =========================================================================
+    const matchTemp = {};
+    function renderMatchingActivity(actId, title, instructionId, pairs) {
+      if (!matchTemp[actId]) {
+        const rightShuffled = pairs.map((p, i) => ({ idx: i, text: p.right }))
+          .sort((a, b) => ((a.idx * 7 + 3) % pairs.length) - ((b.idx * 7 + 3) % pairs.length));
+        matchTemp[actId] = { leftSel: null, matched: {}, wrongPair: null, rightOrder: rightShuffled };
+      }
+      const st = matchTemp[actId];
+      const matchedCount = Object.keys(st.matched).length;
+      const done = matchedCount === pairs.length;
+      return `
+        <section class="activity-box card-wrapper">
+          <div class="activity-header">
+            <div>
+              <span class="tag ${done ? `tag-ok` : ``}">${done ? `Completed (${matchedCount}/${pairs.length})` : `Interactive Matching`}</span>
+              <h3 class="sub-head" style="margin-top:0.35rem;">${escapeHtml(title)}</h3>
+              <p class="qa-id">${escapeHtml(instructionId)}</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="resetMatch('${actId}')">Reset</button>
+          </div>
+          <div class="match-grid">
+            <div class="match-col">
+              <span class="dossier-meta">English (Klik 1 item di kiri)</span>
+              ${pairs.map((p, i) => {
+                const isMatched = !!st.matched[i];
+                const isSel = st.leftSel === i;
+                const isWrong = st.wrongPair && st.wrongPair[0] === i;
+                return `<button type="button" class="match-item ${isMatched ? `is-matched` : ``} ${isSel ? `is-selected` : ``} ${isWrong ? `is-wrong` : ``}"
+                  ${isMatched ? `disabled` : ``} onclick="selectMatchLeft('${actId}', ${i})">
+                  ${escapeHtml(p.left)}
+                </button>`;
+              }).join(``)}
+            </div>
+            <div class="match-col">
+              <span class="dossier-meta">Indonesian Meaning (Klik pasangannya)</span>
+              ${st.rightOrder.map(r => {
+                const isMatched = !!st.matched[r.idx];
+                const isWrong = st.wrongPair && st.wrongPair[1] === r.idx;
+                return `<button type="button" class="match-item ${isMatched ? `is-matched` : ``} ${isWrong ? `is-wrong` : ``}"
+                  ${isMatched ? `disabled` : ``} onclick="selectMatchRight('${actId}', ${r.idx})">
+                  ${escapeHtml(r.text)}
+                </button>`;
+              }).join(``)}
+            </div>
+          </div>
+          <div id="fb-${actId}" class="feedback-banner ${done ? `is-visible ok` : ``}">
+            ${done ? `Bagus sekali! Semua pasangan (${pairs.length}/${pairs.length}) sudah tepat.` : ``}
+          </div>
+        </section>
+      `;
+    }
+    function selectMatchLeft(actId, idx) {
+      const st = matchTemp[actId];
+      if (!st || st.matched[idx]) return;
+      st.leftSel = idx;
+      st.wrongPair = null;
+      renderWorkspace();
+    }
+    function selectMatchRight(actId, rightOrigIdx) {
+      const st = matchTemp[actId];
+      if (!st || st.leftSel === null) {
+        const fb = document.getElementById(`fb-${actId}`);
+        if (fb) {
+          fb.textContent = `Pilih kalimat bahasa Inggris di sebelah kiri terlebih dahulu.`;
+          fb.className = `feedback-banner is-visible warn`;
+        }
+        return;
+      }
+      if (st.leftSel === rightOrigIdx) {
+        st.matched[rightOrigIdx] = true;
+        st.leftSel = null;
+        st.wrongPair = null;
+        if (Object.keys(st.matched).length === st.rightOrder.length) {
+          appState.completedActivities[actId] = true;
+          appState.activityScores[actId] = 100;
+          saveAppState();
+        }
+        renderWorkspace();
+      } else {
+        st.wrongPair = [st.leftSel, rightOrigIdx];
+        renderWorkspace();
+        const fb = document.getElementById(`fb-${actId}`);
+        if (fb) {
+          fb.textContent = `Belum cocok — coba perhatikan arti kata kuncinya dan pilih pasangan yang tepat.`;
+          fb.className = `feedback-banner is-visible err`;
+        }
+      }
+    }
+    function resetMatch(actId) {
+      delete matchTemp[actId];
+      delete appState.completedActivities[actId];
+      saveAppState();
+      renderWorkspace();
+    }
+    // =========================================================================
+    // INTERACTIVE ENGINE 2: MULTIPLE CHOICE / SITUATION QUIZ
+    // =========================================================================
+    const choiceTemp = {};
+    function renderChoiceActivity(actId, title, instructionId, questions) {
+      if (!choiceTemp[actId]) choiceTemp[actId] = {};
+      const st = choiceTemp[actId];
+      const answeredCount = Object.keys(st).length;
+      const correctCount = questions.filter((q, i) => st[i] === q.correct).length;
+      const done = answeredCount === questions.length;
+      return `
+        <section class="activity-box">
+          <div class="activity-header">
+            <div>
+              <span class="tag ${done ? `tag-ok` : ``}">${done ? `Score: ${correctCount}/${questions.length}` : `Interactive Quiz`}</span>
+              <h3 class="sub-head" style="margin-top:0.35rem;">${escapeHtml(title)}</h3>
+              <p class="qa-id">${escapeHtml(instructionId)}</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="resetChoice('${actId}')">Reset</button>
+          </div>
+          <div style="display:grid;gap:var(--space-md);">
+            ${questions.map((q, qi) => {
+              const chosen = st[qi];
+              const isAnswered = chosen !== undefined;
+              return `
+                <div style="border-bottom:1px solid var(--outline-variant);padding-bottom:var(--space-md);">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;margin-bottom:0.4rem;">
+                    <strong>${qi + 1}. ${escapeHtml(q.prompt)}</strong>
+                    ${q.audio ? `<button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`${q.audio.replace(/`/g, ``)}\`, false)"><i data-lucide="volume-2" aria-hidden="true" style="width:14px;height:14px;"></i> Listen</button>` : ``}
+                  </div>
+                  ${q.promptId ? `<div class="qa-id" style="margin-bottom:0.5rem;">${escapeHtml(q.promptId)}</div>` : ``}
+                  <div class="choice-list">
+                    ${q.options.map((opt, oi) => {
+                      let cls = ``;
+                      if (isAnswered) {
+                        if (oi === q.correct) cls = `is-correct`;
+                        else if (oi === chosen) cls = `is-wrong`;
+                      }
+                      return `<button type="button" class="choice-btn ${cls}" onclick="answerChoice('${actId}', ${qi}, ${oi}, ${questions.length}, ${q.correct})">
+                        <span>${escapeHtml(opt)}</span>
+                        ${isAnswered && oi === q.correct ? `<i data-lucide="check" aria-hidden="true" style="width:16px;height:16px;"></i>` : ``}
+                      </button>`;
+                    }).join(``)}
+                  </div>
+                  ${isAnswered ? `<div class="feedback-banner is-visible ${chosen === q.correct ? `ok` : `err`}" style="margin-top:0.5rem;">
+                    ${chosen === q.correct ? escapeHtml(q.fbOk || `Bagus! Jawabanmu sudah tepat.`) : escapeHtml(q.fbErr || `Belum tepat. Jawaban yang benar: ${q.options[q.correct]}`)}
+                  </div>` : ``}
+                </div>
+              `;
+            }).join(``)}
+          </div>
+        </section>
+      `;
+    }
+    function answerChoice(actId, qi, oi, totalQ, correctIdx) {
+      if (!choiceTemp[actId]) choiceTemp[actId] = {};
+      choiceTemp[actId][qi] = oi;
+      if (Object.keys(choiceTemp[actId]).length === totalQ) {
+        appState.completedActivities[actId] = true;
+        saveAppState();
+      }
+      renderWorkspace();
+    }
+    function resetChoice(actId) {
+      delete choiceTemp[actId];
+      delete appState.completedActivities[actId];
+      saveAppState();
+      renderWorkspace();
+    }
+    // =========================================================================
+    // INTERACTIVE ENGINE 3: WORD SCRAMBLE (ARRANGE THE SENTENCES)
+    // =========================================================================
+    const scrambleTemp = {};
+    function renderScrambleActivity(actId, title, instructionId, items) {
+      if (!scrambleTemp[actId]) {
+        scrambleTemp[actId] = items.map(it => {
+          const words = it.words.slice();
+          // Deterministic shuffle
+          const shuffled = words.map((w, i) => ({ w, key: (i * 5 + 3) % words.length }))
+            .sort((a, b) => a.key - b.key)
+            .map(x => x.w);
+          return { bank: shuffled, placed: [], status: null };
+        });
+      }
+      const list = scrambleTemp[actId];
+      const allDone = list.every(s => s.status === `ok`);
+      return `
+        <section class="activity-box">
+          <div class="activity-header">
+            <div>
+              <span class="tag ${allDone ? `tag-ok` : ``}">${allDone ? `Completed` : `Sentence Builder`}</span>
+              <h3 class="sub-head" style="margin-top:0.35rem;">${escapeHtml(title)}</h3>
+              <p class="qa-id">${escapeHtml(instructionId)}</p>
+            </div>
+          </div>
+          <div style="display:grid;gap:var(--space-md);">
+            ${items.map((it, qi) => {
+              const st = list[qi];
+              return `
+                <div style="border-bottom:1px solid var(--outline-variant);padding-bottom:var(--space-md);">
+                  <div style="font-weight:600;margin-bottom:0.35rem;">${qi + 1}. Arti Indonesia: "${escapeHtml(it.id)}"</div>
+                  <div class="dossier-meta" style="margin-bottom:0.25rem;">Susunan Kalimat Anda (Klik kata di bawah untuk menyusun, klik kata di kotak ini untuk mengembalikan):</div>
+                  <div class="chip-zone">
+                    ${st.placed.length === 0 ? `<span style="color:var(--on-surface-variant);font-size:0.85rem;">Klik kata-kata di bawah...</span>` :
+                      st.placed.map((w, pi) => `<button type="button" class="word-chip in-zone" onclick="removePlacedChip('${actId}', ${qi}, ${pi})">${escapeHtml(w)}</button>`).join(``)}
+                  </div>
+                  <div class="chip-bank" style="margin-top:0.4rem;">
+                    ${st.bank.map((w, bi) => w === null ? `` :
+                      `<button type="button" class="word-chip" onclick="pickWordChip('${actId}', ${qi}, ${bi})">${escapeHtml(w)}</button>`
+                    ).join(``)}
+                  </div>
+                  <div style="display:flex;gap:0.5rem;margin-top:0.5rem;flex-wrap:wrap;">
+                    <button type="button" class="btn btn-sm" onclick="checkScramble('${actId}', ${qi}, \`${it.answer.replace(/`/g, ``)}\`)">Check Sentence</button>
+                    <button type="button" class="btn btn-secondary btn-sm" onclick="resetScramble('${actId}', ${qi})">Reset</button>
+                    <button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`${it.answer.replace(/`/g, ``)}\`, false)">
+                      <i data-lucide="volume-2" aria-hidden="true" style="width:14px;height:14px;"></i> Listen Target
+                    </button>
+                  </div>
+                  ${st.status === `ok` ? `<div class="feedback-banner is-visible ok" style="margin-top:0.4rem;">Bagus! Kalimat sudah benar: "${escapeHtml(it.answer)}"</div>` : ``}
+                  ${st.status === `err` ? `<div class="feedback-banner is-visible err" style="margin-top:0.4rem;">Urutan belum tepat. Coba perhatikan pola subjek + kata kerja (Contoh awal: "${escapeHtml(it.words[0])}...").</div>` : ``}
+                </div>
+              `;
+            }).join(``)}
+          </div>
+        </section>
+      `;
+    }
+    function pickWordChip(actId, qi, bi) {
+      const st = scrambleTemp[actId][qi];
+      const w = st.bank[bi];
+      if (!w) return;
+      st.bank[bi] = null;
+      st.placed.push(w);
+      st.status = null;
+      renderWorkspace();
+    }
+    function removePlacedChip(actId, qi, pi) {
+      const st = scrambleTemp[actId][qi];
+      const w = st.placed.splice(pi, 1)[0];
+      const emptySlot = st.bank.indexOf(null);
+      if (emptySlot !== -1) st.bank[emptySlot] = w;
+      else st.bank.push(w);
+      st.status = null;
+      renderWorkspace();
+    }
+    function checkScramble(actId, qi, expected) {
+      const st = scrambleTemp[actId][qi];
+      const built = st.placed.join(` `).replace(/\s+([.,?])/g, `$1`).trim();
+      const normBuilt = built.toLowerCase().replace(/[.?!]/g, ``);
+      const normExp = expected.toLowerCase().replace(/[.?!]/g, ``);
+      if (normBuilt === normExp) {
+        st.status = `ok`;
+        if (scrambleTemp[actId].every(x => x.status === `ok`)) {
+          appState.completedActivities[actId] = true;
+          saveAppState();
+        }
+      } else {
+        st.status = `err`;
+      }
+      renderWorkspace();
+    }
+    function resetScramble(actId, qi) {
+      delete scrambleTemp[actId];
+      renderWorkspace();
+    }
+    // =========================================================================
+    // INTERACTIVE ENGINE 4: SPEAKING FLASHCARD PRACTICE
+    // =========================================================================
+    const flashState = {};
+    function renderFlashcardPractice(modId, title, instructionId, cards) {
+      if (!flashState[modId]) flashState[modId] = { idx: 0, showAns: false };
+      const st = flashState[modId];
+      const c = cards[st.idx % cards.length];
+      return `
+        <section class="activity-box">
+          <div class="activity-header">
+            <div>
+              <span class="tag">Speaking Practice (${st.idx + 1} / ${cards.length})</span>
+              <h3 class="sub-head" style="margin-top:0.35rem;">${escapeHtml(title)}</h3>
+              <p class="qa-id">${escapeHtml(instructionId)}</p>
+            </div>
+            <div style="display:flex;gap:0.4rem;">
+              <button type="button" class="btn btn-secondary btn-sm" onclick="prevFlashcard('${modId}', ${cards.length})">Prev</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="nextFlashcard('${modId}', ${cards.length})">Next</button>
+            </div>
+          </div>
+          <div class="figure-card" style="background:var(--background);">
+            <div class="dossier-meta">Interviewer Asks:</div>
+            <h4 class="qa-en" style="margin-top:0.35rem;">${escapeHtml(c.en)}</h4>
+            <p class="qa-id">Artinya: ${escapeHtml(c.id)}</p>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:var(--space-md);">
+              <button type="button" class="btn btn-sm" onclick="speakText(\`${c.en.replace(/`/g, ``)}\`, false)">
+                <i data-lucide="volume-2" aria-hidden="true" style="width:15px;height:15px;"></i> Listen Question
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="toggleCardAnswer('${modId}')">
+                ${st.showAns ? `Hide Suggested Answer` : `Show Suggested Answer`}
+              </button>
+              <button type="button" class="btn btn-gold btn-sm" onclick="markFlashcardDone('${modId}', ${cards.length})">
+                <i data-lucide="check" aria-hidden="true" style="width:15px;height:15px;"></i> I Practised Aloud!
+              </button>
+            </div>
+            ${st.showAns ? `
+              <div class="answer-drawer" style="margin-top:var(--space-md);">
+                <div class="answer-en">"${escapeHtml(c.ansEn)}"</div>
+                <div class="answer-id">Artinya: "${escapeHtml(c.ansId)}"</div>
+                <button type="button" class="btn btn-secondary btn-sm" style="width:fit-content;margin-top:0.35rem;" onclick="speakText(\`${c.ansEn.replace(/`/g, ``)}\`, false)">
+                  <i data-lucide="volume-2" aria-hidden="true" style="width:14px;height:14px;"></i> Listen Answer
+                </button>
+              </div>
+            ` : ``}
+          </div>
+        </section>
+      `;
+    }
+    function nextFlashcard(modId, len) {
+      if (!flashState[modId]) flashState[modId] = { idx: 0, showAns: false };
+      flashState[modId].idx = (flashState[modId].idx + 1) % len;
+      flashState[modId].showAns = false;
+      renderWorkspace();
+    }
+    function prevFlashcard(modId, len) {
+      if (!flashState[modId]) flashState[modId] = { idx: 0, showAns: false };
+      flashState[modId].idx = (flashState[modId].idx - 1 + len) % len;
+      flashState[modId].showAns = false;
+      renderWorkspace();
+    }
+    function toggleCardAnswer(modId) {
+      if (!flashState[modId]) flashState[modId] = { idx: 0, showAns: false };
+      flashState[modId].showAns = !flashState[modId].showAns;
+      renderWorkspace();
+    }
+    function markFlashcardDone(modId, len) {
+      appState.completedActivities[modId + `_speak`] = true;
+      saveAppState();
+      nextFlashcard(modId, len);
+    }
+    // =========================================================================
+    // SVG TECHNICAL ILLUSTRATIONS (Adult Professional Line & Flat Accent Style)
+    // =========================================================================
+    function svgWorkshopCar() {
+      return `<svg viewBox="0 0 260 110" style="width:100%;max-height:110px;" aria-hidden="true">
+        <rect x="10" y="88" width="240" height="6" class="svg-fill-stone"/>
+        <path d="M35 72 L52 44 L108 38 L158 38 L196 54 L224 58 L228 74 L35 74 Z" class="svg-fill-slate svg-stroke-ink"/>
+        <path d="M62 46 L104 42 L104 56 L54 56 Z" class="svg-fill-gold svg-stroke-ink"/>
+        <path d="M112 42 L154 42 L182 56 L112 56 Z" class="svg-fill-gold svg-stroke-ink"/>
+        <circle cx="76" cy="76" r="14" class="svg-fill-stone svg-stroke-ink"/>
+        <circle cx="76" cy="76" r="6" class="svg-stroke-sec"/>
+        <circle cx="186" cy="76" r="14" class="svg-fill-stone svg-stroke-ink"/>
+        <circle cx="186" cy="76" r="6" class="svg-stroke-sec"/>
+      </svg>`;
+    }
+    function svgToolIcon(kind) {
+      if (kind === `screwdriver`) {
+        return `<svg viewBox="0 0 80 80" style="width:64px;height:64px;" aria-hidden="true">
+          <rect x="14" y="48" width="24" height="14" rx="4" transform="rotate(-45 26 55)" class="svg-fill-gold svg-stroke-ink"/>
+          <line x1="36" y1="44" x2="62" y2="18" class="svg-stroke-ink"/>
+          <polygon points="60,16 66,14 64,20" class="svg-stroke-sec"/>
+        </svg>`;
+      }
+      if (kind === `wrench`) {
+        return `<svg viewBox="0 0 80 80" style="width:64px;height:64px;" aria-hidden="true">
+          <path d="M22 58 L50 30 A11 11 0 1 1 60 40 L52 38 L46 44 L48 52 A11 11 0 1 1 22 58 Z" class="svg-fill-slate svg-stroke-ink"/>
+        </svg>`;
+      }
+      return `<svg viewBox="0 0 80 80" style="width:64px;height:64px;" aria-hidden="true">
+        <rect x="18" y="24" width="34" height="18" rx="3" class="svg-fill-gold svg-stroke-ink"/>
+        <rect x="24" y="42" width="12" height="22" rx="2" class="svg-fill-stone svg-stroke-ink"/>
+        <line x1="52" y1="33" x2="68" y2="33" class="svg-stroke-sec"/>
+        <line x1="58" y1="30" x2="62" y2="36" class="svg-stroke-ink"/>
+      </svg>`;
+    }
+    function svgSlovakiaBadge() {
+      return `<svg viewBox="0 0 260 110" style="width:100%;max-height:110px;" aria-hidden="true">
+        <rect x="12" y="14" width="236" height="82" rx="4" class="svg-fill-stone svg-stroke-ink"/>
+        <path d="M40 65 Q70 35 120 42 T210 38 L224 58 L190 78 L110 74 L54 80 Z" class="svg-fill-slate svg-stroke-sec"/>
+        <circle cx="80" cy="64" r="5" class="svg-fill-gold svg-stroke-ink"/>
+        <circle cx="152" cy="54" r="5" class="svg-fill-gold svg-stroke-ink"/>
+        <line x1="80" y1="64" x2="152" y2="54" class="svg-stroke-ink" stroke-dasharray="4 3"/>
+        <text x="58" y="90" style="font-family:var(--font-label);font-size:9px;fill:var(--on-surface);">BRATISLAVA / TRNAVA</text>
+        <text x="148" y="44" style="font-family:var(--font-label);font-size:9px;fill:var(--secondary);">AUTO HUB</text>
+      </svg>`;
+    }
+    // =========================================================================
+    // VIEW RENDERERS
+    // =========================================================================
+    function renderWorkspace() {
+      const ws = document.getElementById(`workspace`);
+      if (!ws) return;
+      const v = appState.currentView;
+      let html = `<div id="global-toast" class="feedback-banner"></div>`;
+      if (v === `home`) html += renderHome();
+      else if (v === `m1`) html += renderModule1();
+      else if (v === `m2`) html += renderModule2();
+      else if (v === `m3`) html += renderModule3();
+      else if (v === `m4`) html += renderModule4();
+      else if (v === `m5`) html += renderModule5();
+      else if (v === `m6`) html += renderModule6();
+      else if (v === `m7`) html += renderModule7();
+      else if (v === `m8`) html += renderModule8();
+      else if (v === `m9`) html += renderModule9();
+      ws.innerHTML = html;
+      refreshIcons();
+    }
+    function renderFooterNav(prevId, nextId, nextLabel) {
+      return `
+        <div class="footer-nav">
+          ${prevId ? `<button type="button" class="btn btn-secondary" onclick="navigateTo('${prevId}')"><i data-lucide="arrow-left" aria-hidden="true" style="width:16px;height:16px;"></i> Previous Module</button>` : `<span></span>`}
+          ${nextId ? `<button type="button" class="btn" onclick="navigateTo('${nextId}')">${escapeHtml(nextLabel || `Next Module`)} <i data-lucide="arrow-right" aria-hidden="true" style="width:16px;height:16px;"></i></button>` : ``}
+        </div>
+      `;
+    }
+    // -------------------------------------------------------------------------
+    // HOME DASHBOARD
+    // -------------------------------------------------------------------------
+    function renderHome() {
+      const doneAct = Object.keys(appState.completedActivities).filter(k => appState.completedActivities[k]).length;
+      const practicedQ = Object.keys(appState.practicedQuestions).filter(k => appState.practicedQuestions[k]).length;
+      const mockDone = Object.keys(appState.mockSession.evaluations || {}).length;
+      const flaggedCount = Object.keys(appState.flaggedQuestions).filter(k => appState.flaggedQuestions[k]).length;
+      const cards = [
+        { id: `m1`, num: `01`, title: `Introducing Yourself`, idTitle: `Perkenalan Diri`, desc: `7 pertanyaan dasar, keluarga, pendidikan, matching, susun kalimat & latihan bicara.` },
+        { id: `m2`, num: `02`, title: `Previous & Current Work`, idTitle: `Pengalaman Kerja`, desc: `Bedakan pekerjaan dahulu (worked/was) vs sekarang (work/am/have worked), kosa kata bengkel & timeline.` },
+        { id: `m3`, num: `03`, title: `Company & Job Description`, idTitle: `Perusahaan & Tugas`, desc: `Fokus Lear Corporation (car seats) vs Stellantis (cars), alat kerja (obeng, kunci, bor) & tanggung jawab.` },
+        { id: `m4`, num: `04`, title: `Job Readiness & Conditions`, idTitle: `Kesiapan Kerja`, desc: `Kerja shift, berdiri lama, lembur, di bawah tekanan, 48 jam/minggu & aturan perusahaan.` },
+        { id: `m5`, num: `05`, title: `Salary & Slovakia`, idTitle: `Gaji & Slovakia`, desc: `Gaji sebelumnya vs ekspektasi gaji (EUR), alasan ke Slovakia, kontrak & tinggi badan.` },
+        { id: `m6`, num: `06`, title: `Useful Interview Expressions`, idTitle: `Ungkapan Penting`, desc: `Cara sopan meminta pengulangan/pelan saat tidak paham + panduan jujur pertanyaan ibadah.` },
+        { id: `m7`, num: `07`, title: `Speaking Practice`, idTitle: `Latihan Berbicara`, desc: `Gabungkan perkenalan 30-45 detik, jelaskan kerja 60 detik dengan timer & quick-fire quiz.` },
+        { id: `m8`, num: `08`, title: `Full Mock Interview`, idTitle: `Simulasi Wawancara (40 Soal)`, desc: `Simulasi wawancara kerja lengkap dengan audio, input suara/ketik, evaluasi A1 & skor.` }
+      ];
+      return `
+        <section class="two-col">
+          <div class="figure-card">
+            <div class="dossier-bar">
+              <span class="dossier-pill">COURSE BRIEFING</span>
+              <span class="dossier-meta">Target: Indonesian A1 Adult Learner</span>
+            </div>
+            <h2 class="section-head">Welcome! Siapkan Diri Anda untuk Wawancara Kerja di Slovakia</h2>
+            <p>Platform ini dirancang khusus untuk membantu Anda memahami pertanyaan wawancara dalam bahasa Inggris sederhana (Level A1), menyusun jawaban jujur sesuai pengalaman Anda, dan berlatih berbicara dengan percaya diri.</p>
+            <div class="callout-note" style="margin:var(--space-md) 0;">
+              <strong>Langkah Pertama (Cara Belajar):</strong>
+              <ol style="margin:0.4rem 0 0 1.2rem;padding:0;">
+                <li>Klik tombol <strong>Edit Profile / Profil</strong> di atas untuk mengisi nama, perusahaan tujuan (Lear atau Stellantis), pengalaman kerja, dan gaji Anda.</li>
+                <li>Pelajari Modul 01 sampai 07 secara berurutan dan selesaikan setiap latihan interaktif.</li>
+                <li>Uji kesiapan Anda di <strong>Modul 08: Full Mock Interview</strong>.</li>
+              </ol>
+            </div>
+            <div style="display:flex;gap:var(--space-sm);flex-wrap:wrap;margin-top:var(--space-md);">
+              <button type="button" class="btn" onclick="navigateTo('m1')">
+                <i data-lucide="play" aria-hidden="true" style="width:16px;height:16px;"></i> Start Learning / Mulai Belajar
+              </button>
+              <button type="button" class="btn btn-gold" onclick="toggleProfileDrawer()">
+                <i data-lucide="user-check" aria-hidden="true" style="width:16px;height:16px;"></i> Confirm My Details
+              </button>
+              <button type="button" class="btn btn-secondary" onclick="navigateTo('m8')">
+                Go to Mock Interview (40 Q)
+              </button>
+            </div>
+          </div>
+          <div style="display:grid;gap:var(--space-md);">
+            <div class="illus-card">
+              ${svgWorkshopCar()}
+              <div class="dossier-meta">Automotive &amp; Manufacturing Track · Slovakia</div>
+              <div style="font-size:0.88rem;color:var(--on-surface-variant);">Latihan situasi bengkel otomotif, perakitan jok mobil (Lear), dan lini produksi mobil (Stellantis).</div>
+            </div>
+            <div class="card-grid" style="grid-template-columns:1fr 1fr;gap:var(--space-sm);">
+              <div class="figure-card" style="padding:var(--space-md);">
+                <div class="dossier-meta">Activities Done</div>
+                <div style="font-family:var(--font-headline);font-size:1.8rem;font-weight:700;">${doneAct} / 18</div>
+              </div>
+              <div class="figure-card" style="padding:var(--space-md);">
+                <div class="dossier-meta">Mock Interview</div>
+                <div style="font-family:var(--font-headline);font-size:1.8rem;font-weight:700;">${mockDone} / 40</div>
+              </div>
+              <div class="figure-card" style="padding:var(--space-md);">
+                <div class="dossier-meta">Q&amp;A Practised</div>
+                <div style="font-family:var(--font-headline);font-size:1.8rem;font-weight:700;">${practicedQ}</div>
+              </div>
+              <div class="figure-card" style="padding:var(--space-md);">
+                <div class="dossier-meta">Flagged Review</div>
+                <div style="font-family:var(--font-headline);font-size:1.8rem;font-weight:700;">${flaggedCount}</div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section style="margin-top:var(--space-md);">
+          <div class="dossier-bar">
+            <span class="dossier-pill">CURRICULUM</span>
+            <span class="dossier-meta">8 Core Learning Modules + Final Review</span>
+          </div>
+          <div class="card-grid">
+            ${cards.map(c => {
+              const started = isModuleStartedOrDone(c.id);
+              return `
+                <article class="figure-card" style="display:grid;gap:var(--space-sm);align-content:space-between;">
+                  <div>
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.35rem;">
+                      <span class="qa-index">MODULE ${c.num}</span>
+                      ${started ? `<span class="tag tag-ok">Active / Done</span>` : `<span class="dossier-meta">A1 Level</span>`}
+                    </div>
+                    <h3 style="font-family:var(--font-headline);font-size:1.25rem;margin:0;">${c.title}</h3>
+                    <div style="font-weight:600;color:var(--secondary);font-size:0.88rem;margin-bottom:0.4rem;">${c.idTitle}</div>
+                    <p style="font-size:0.88rem;color:var(--on-surface-variant);margin:0;">${c.desc}</p>
+                  </div>
+                  <button type="button" class="btn btn-secondary btn-sm" style="width:100%;justify-content:space-between;" onclick="navigateTo('${c.id}')">
+                    <span>Open Module ${c.num}</span>
+                    <i data-lucide="arrow-right" aria-hidden="true" style="width:15px;height:15px;"></i>
+                  </button>
+                </article>
+              `;
+            }).join(``)}
+          </div>
+        </section>
+      `;
+    }
+    // -------------------------------------------------------------------------
+    // MODULE 1 — INTRODUCING YOURSELF
+    // -------------------------------------------------------------------------
+    function renderModule1() {
+      const p = getPersonalizedAnswers();
+      const introEn = `My name is ${p.name}. I am from Indonesia. I have ${p.prevYears} years of experience as a ${p.prevJob} at ${p.prevComp}.`;
+      const introId = `Nama saya ${p.name}. Saya berasal dari Indonesia. Saya memiliki pengalaman ${p.prevYears} tahun sebagai ${p.prevJob} di ${p.prevComp}.`;
+      return `
+        <section class="figure-card">
+          <div class="dossier-bar">
+            <span class="dossier-pill">MODULE 01</span>
+            <span class="dossier-meta">Introducing Yourself · Perkenalan Diri</span>
+          </div>
+          <h2 class="section-head">Introducing Yourself &amp; Personal Information</h2>
+          <p class="standfirst">Tujuan Belajar: Anda dapat memperkenalkan diri dan menjawab 7 pertanyaan pribadi dasar dalam bahasa Inggris dengan jelas dan jujur.</p>
+          <p class="qa-id">Semua jawaban contoh otomatis menggunakan data profil Anda. Klik <strong>Edit Profile / Profil</strong> di atas jika ingin mengubah nama, umur, atau pendidikan Anda.</p>
+        </section>
+        <section style="display:grid;gap:var(--space-md);">
+          ${renderQACard(`m1_q1`, `Q01`, `Tell me about yourself.`, `Ceritakan tentang diri Anda.`,
+            introEn, introId, `Gunakan kalimat pendek: Nama, asal negara, dan pengalaman kerja utama Anda.`)}
+          ${renderQACard(`m1_q2`, `Q02`, `Where are you from?`, `Anda berasal dari mana?`,
+            `I am from Indonesia.`, `Saya berasal dari Indonesia.`)}
+          ${renderQACard(`m1_q3`, `Q03`, `How old are you?`, `Berapa umur Anda?`,
+            `I am ${p.age} years old.`, `Umur saya ${p.age} tahun.`)}
+          ${renderQACard(`m1_q4`, `Q04`, `Are you married?`, `Apakah Anda sudah menikah?`,
+            p.maritalEn, p.maritalId)}
+          ${renderQACard(`m1_q5`, `Q05`, `Do you have children?`, `Apakah Anda memiliki anak?`,
+            p.childEn, p.childId)}
+          ${renderQACard(`m1_q6`, `Q06`, `Is your family supportive of your decision to work abroad?`, `Apakah keluarga Anda mendukung keputusan Anda untuk bekerja di luar negeri?`,
+            `Yes, my family supports me.`, `Ya, keluarga saya mendukung saya.`)}
+          ${renderQACard(`m1_q7`, `Q07`, `What is your educational background?`, `Apa latar belakang pendidikan Anda?`,
+            `I have a ${p.edu}.`, `Saya lulusan ${p.edu}.`, `Anda bisa mengedit pendidikan asli Anda di menu Profil.`)}
+        </section>
+        <section class="aside-box">
+          <h3 class="sub-head">Sentence Patterns &amp; Vocabulary (Pola Kalimat Dasar)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>English Pattern</th><th>Indonesian Meaning</th><th>Audio</th></tr></thead>
+              <tbody>
+                <tr><td><strong>My name is ...</strong></td><td>Nama saya ...</td><td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`My name is\`, false)">Listen</button></td></tr>
+                <tr><td><strong>I am from ...</strong></td><td>Saya berasal dari ...</td><td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`I am from Indonesia\`, false)">Listen</button></td></tr>
+                <tr><td><strong>I am ... years old.</strong></td><td>Umur saya ... tahun.</td><td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`I am twenty eight years old\`, false)">Listen</button></td></tr>
+                <tr><td><strong>I have ... years of experience.</strong></td><td>Saya memiliki pengalaman ... tahun.</td><td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`I have five years of experience\`, false)">Listen</button></td></tr>
+                <tr><td><strong>I want to work abroad because ...</strong></td><td>Saya ingin bekerja di luar negeri karena ...</td><td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`I want to work abroad because I want to improve my skills\`, false)">Listen</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        ${renderMatchingActivity(`m1_match`, `Activity 1: Personal Information Matching`, `Cocokkan pertanyaan bahasa Inggris di sebelah kiri dengan artinya dalam bahasa Indonesia di sebelah kanan.`, [
+          { left: `Tell me about yourself.`, right: `Ceritakan tentang diri Anda.` },
+          { left: `Where are you from?`, right: `Anda berasal dari mana?` },
+          { left: `How old are you?`, right: `Berapa umur Anda?` },
+          { left: `Are you married?`, right: `Apakah Anda sudah menikah?` },
+          { left: `Do you have children?`, right: `Apakah Anda memiliki anak?` },
+          { left: `What is your educational background?`, right: `Apa latar belakang pendidikan Anda?` }
+        ])}
+        <section class="activity-box">
+          <div class="activity-header">
+            <div>
+              <span class="tag ${appState.completedActivities[`m1_fill`] ? `tag-ok` : ``}">Activity 2: Complete My Introduction</span>
+              <h3 class="sub-head" style="margin-top:0.35rem;">Lengkapi Kalimat Perkenalan Diri Anda</h3>
+              <p class="qa-id">Isi bagian yang kosong dengan informasi Anda sendiri, lalu klik Periksa &amp; Dengarkan.</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="fillM1FromProfile()">Isi Otomatis dari Profil</button>
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="m1f-name">My name is ...</label>
+              <input class="input" id="m1f-name" type="text" placeholder="Nama lengkap Anda">
+            </div>
+            <div class="field">
+              <label for="m1f-country">I am from ...</label>
+              <input class="input" id="m1f-country" type="text" value="Indonesia">
+            </div>
+            <div class="field">
+              <label for="m1f-age">I am ... years old</label>
+              <input class="input" id="m1f-age" type="text" placeholder="e.g. 28">
+            </div>
+            <div class="field">
+              <label for="m1f-years">I have ... years of experience</label>
+              <input class="input" id="m1f-years" type="text" placeholder="e.g. three">
+            </div>
+            <div class="field">
+              <label for="m1f-job">as a ...</label>
+              <input class="input" id="m1f-job" type="text" placeholder="e.g. mechanic assistant">
+            </div>
+          </div>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+            <button type="button" class="btn" onclick="checkM1Fill()">Check &amp; Generate My Intro</button>
+          </div>
+          <div id="fb-m1-fill" class="feedback-banner"></div>
+        </section>
+        ${renderScrambleActivity(`m1_scramble`, `Activity 3: Arrange the Sentences`, `Susun kata-kata acak berikut menjadi kalimat perkenalan bahasa Inggris yang benar.`, [
+          { words: [`I`, `am`, `from`, `Indonesia.`], answer: `I am from Indonesia.`, id: `Saya berasal dari Indonesia.` },
+          { words: [`Yes,`, `my`, `family`, `supports`, `me.`], answer: `Yes, my family supports me.`, id: `Ya, keluarga saya mendukung saya.` },
+          { words: [`I`, `have`, `five`, `years`, `of`, `experience.`], answer: `I have five years of experience.`, id: `Saya memiliki pengalaman lima tahun.` }
+        ])}
+        ${renderFlashcardPractice(`m1`, `Activity 4: Speaking Practice (Latihan Bicara)`, `Dengarkan pertanyaan satu per satu, ucapkan jawaban Anda dengan suara keras, lalu cek jawaban contoh.`, [
+          { en: `Tell me about yourself.`, id: `Ceritakan tentang diri Anda.`, ansEn: introEn, ansId: introId },
+          { en: `Where are you from?`, id: `Anda berasal dari mana?`, ansEn: `I am from Indonesia.`, ansId: `Saya berasal dari Indonesia.` },
+          { en: `How old are you?`, id: `Berapa umur Anda?`, ansEn: `I am ${p.age} years old.`, ansId: `Umur saya ${p.age} tahun.` },
+          { en: `Is your family supportive of your decision to work abroad?`, id: `Apakah keluarga Anda mendukung?`, ansEn: `Yes, my family supports me.`, ansId: `Ya, keluarga saya mendukung saya.` }
+        ])}
+        ${renderFooterNav(`home`, `m2`, `Next: Module 02 — Work Experience`)}
+      `;
+    }
+    function fillM1FromProfile() {
+      const p = getPersonalizedAnswers();
+      const set = (id, v) => { const el = document.getElementById(id); if (el) el.value = v; };
+      set(`m1f-name`, p.name.startsWith(`[`) ? `` : p.name);
+      set(`m1f-country`, `Indonesia`);
+      set(`m1f-age`, p.age.startsWith(`[`) ? `` : p.age);
+      set(`m1f-years`, p.prevYears.startsWith(`[`) ? `` : p.prevYears);
+      set(`m1f-job`, p.prevJob.startsWith(`[`) ? `` : p.prevJob);
+    }
+    function checkM1Fill() {
+      const g = id => (document.getElementById(id) ? document.getElementById(id).value.trim() : ``);
+      const name = g(`m1f-name`), country = g(`m1f-country`), age = g(`m1f-age`), years = g(`m1f-years`), job = g(`m1f-job`);
+      const fb = document.getElementById(`fb-m1-fill`);
+      if (!fb) return;
+      if (!name || !country || !age || !years || !job) {
+        fb.textContent = `Mohon lengkapi semua kolom terlebih dahulu agar kalimat perkenalan Anda lengkap.`;
+        fb.className = `feedback-banner is-visible warn`;
+        return;
+      }
+      const sentence = `My name is ${name}. I am from ${country}. I am ${age} years old. I have ${years} years of experience as a ${job}.`;
+      fb.innerHTML = `Bagus! Perkenalan Anda siap: <strong>"${escapeHtml(sentence)}"</strong> <button type="button" class="btn btn-secondary btn-sm" style="margin-left:0.5rem;" onclick="speakText(\`${sentence.replace(/`/g, ``)}\`, false)">Listen</button>`;
+      fb.className = `feedback-banner is-visible ok`;
+      appState.completedActivities[`m1_fill`] = true;
+      saveAppState();
+    }
+    // -------------------------------------------------------------------------
+    // MODULE 2 — PREVIOUS AND CURRENT WORK EXPERIENCE
+    // -------------------------------------------------------------------------
+    function renderModule2() {
+      const p = getPersonalizedAnswers();
+      const vocab = [
+        [`Mechanic`, `Mekanik`], [`Mechanic assistant`, `Asisten mekanik`],
+        [`Car polishing assistant`, `Asisten poles mobil`], [`Vehicle`, `Kendaraan`],
+        [`Engine`, `Mesin`], [`Engine oil`, `Oli mesin`],
+        [`Maintenance`, `Perawatan`], [`Repair`, `Memperbaiki`],
+        [`Check`, `Memeriksa`], [`Replace`, `Mengganti`],
+        [`Polish`, `Memoles`], [`Scratches`, `Goresan`],
+        [`Protective coating`, `Lapisan pelindung`], [`Tools`, `Peralatan`],
+        [`Workshop`, `Bengkel`]
+      ];
+      return `
+        <section class="figure-card">
+          <div class="dossier-bar">
+            <span class="dossier-pill">MODULE 02</span>
+            <span class="dossier-meta">Previous &amp; Current Work Experience · Pengalaman Kerja</span>
+          </div>
+          <h2 class="section-head">Past vs. Current Employment &amp; Automotive Tasks</h2>
+          <p class="standfirst">Tujuan Belajar: Membedakan dengan jelas pekerjaan Anda dahulu (Past) dan pekerjaan Anda sekarang (Present), lama bekerja, serta tugas bengkel.</p>
+        </section>
+        <section class="figure-card">
+          <h3 class="sub-head">C. Grammar Focus — Past vs. Present (Wajib Dipahami!)</h3>
+          <p class="qa-id" style="margin-bottom:var(--space-md);">Pewawancara sering membedakan pertanyaan tentang <strong>masa lalu (sudah selesai)</strong> dan <strong>sekarang (masih berjalan)</strong>. Perhatikan tabel berikut:</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Form (Bentuk)</th><th>Meaning (Arti)</th><th>Example (Contoh)</th><th>Audio</th></tr></thead>
+              <tbody>
+                <tr><td><strong>I work</strong></td><td>Pekerjaan sekarang</td><td>I work as a mechanic.</td><td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`I work as a mechanic\`, false)">Listen</button></td></tr>
+                <tr><td><strong>I worked</strong></td><td>Pekerjaan dahulu (sudah selesai)</td><td>I worked at Honda Pacific.</td><td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`I worked at Honda Pacific\`, false)">Listen</button></td></tr>
+                <tr><td><strong>I am</strong></td><td>Keadaan / profesi sekarang</td><td>I am a mechanic.</td><td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`I am a mechanic\`, false)">Listen</button></td></tr>
+                <tr><td><strong>I was</strong></td><td>Keadaan / profesi dahulu</td><td>I was a mechanic assistant.</td><td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`I was a mechanic assistant\`, false)">Listen</button></td></tr>
+                <tr><td><strong>I have worked</strong></td><td>Sudah bekerja (masih bekerja sampai sekarang)</td><td>I have worked there for two years.</td><td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`I have worked there for two years\`, false)">Listen</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="two-col" style="margin-top:var(--space-md);">
+            <div class="callout-warn">
+              <strong>Aturan Penting "did" (Past Question):</strong><br>
+              Pola: <em>Where / What / When + did + subject + kata kerja dasar (base verb)</em>.<br>
+              <span style="color:var(--positive);font-weight:700;">Benar:</span> "Where did you <strong>work</strong>?"<br>
+              <span style="color:var(--error);font-weight:700;">Salah:</span> "Where did you <strong>worked</strong>?" (Jangan tambah -ed setelah did!)
+            </div>
+            <div class="callout-note">
+              <strong>Aturan Penting "helped":</strong><br>
+              Setelah kata <em>helped</em>, gunakan kata kerja dasar (base verb).<br>
+              <span style="color:var(--positive);font-weight:700;">Benar:</span> "I helped <strong>repair</strong> cars."<br>
+              <span style="color:var(--error);font-weight:700;">Salah:</span> "I helped <strong>repaired</strong> cars."
+            </div>
+          </div>
+        </section>
+        <section style="display:grid;gap:var(--space-md);">
+          <h3 class="sub-head">A. Previous Employment — Pekerjaan Sebelumnya</h3>
+          ${renderQACard(`m2_q1`, `Q01`, `Where did you work before?`, `Di mana Anda bekerja sebelumnya?`, `I worked at ${p.prevComp}.`, `Saya bekerja di ${p.prevComp}.`)}
+          ${renderQACard(`m2_q2`, `Q02`, `What was your previous job?`, `Apa pekerjaan Anda sebelumnya?`, `I was a ${p.prevJob}.`, `Saya adalah seorang ${p.prevJob}.`)}
+          ${renderQACard(`m2_q3`, `Q03`, `How long did you work there?`, `Berapa lama Anda bekerja di sana?`, `I worked there for ${p.prevYears} years.`, `Saya bekerja di sana selama ${p.prevYears} tahun.`)}
+          ${renderQACard(`m2_q4`, `Q04`, `When did you work there?`, `Kapan Anda bekerja di sana?`, `I worked there from ${p.prevDates}.`, `Saya bekerja di sana dari tahun ${p.prevDates}.`, `Pastikan Anda memakai tahun kerja asli Anda (edit di Profil).`)}
+          ${renderQACard(`m2_q5`, `Q05`, `Do you have other work experience?`, `Apakah Anda memiliki pengalaman kerja lainnya?`, `Yes, I also worked as a car polishing assistant for three years.`, `Ya, saya juga bekerja sebagai asisten poles mobil selama tiga tahun.`, `Ganti dengan pengalaman lain Anda yang sebenarnya jika ada.`)}
+          <h3 class="sub-head" style="margin-top:var(--space-md);">B. Current Employment — Pekerjaan Sekarang</h3>
+          ${renderQACard(`m2_q6`, `Q06`, `Where do you work now?`, `Di mana Anda bekerja sekarang?`, p.currWorkingEn, p.currWorkingId)}
+          ${renderQACard(`m2_q7`, `Q07`, `What is your current job?`, `Apa pekerjaan Anda sekarang?`, appState.profile.currStatus === `yes` ? `I am a ${p.currJob}.` : `I am not working now. My previous job was a ${p.prevJob}.`, appState.profile.currStatus === `yes` ? `Saya seorang ${p.currJob}.` : `Saya sedang tidak bekerja sekarang. Pekerjaan saya sebelumnya adalah ${p.prevJob}.`)}
+          ${renderQACard(`m2_q8`, `Q08`, `What do you do at your current job?`, `Apa yang Anda lakukan di pekerjaan sekarang?`, `I repair cars and help with maintenance.`, `Saya memperbaiki mobil dan membantu perawatan.`)}
+          ${renderQACard(`m2_q9`, `Q09`, `How long have you worked there?`, `Sudah berapa lama Anda bekerja di sana?`, `I have worked there for ${p.currYears}.`, `Saya sudah bekerja di sana selama ${p.currYears}.`, `Gunakan "have worked" jika Anda masih bekerja di perusahaan tersebut sampai hari ini.`)}
+          ${renderQACard(`m2_q10`, `Q10`, `Are you still working there?`, `Apakah Anda masih bekerja di sana?`, appState.profile.currStatus === `yes` ? `Yes, I am still working there.` : `No, I am not working there anymore.`, appState.profile.currStatus === `yes` ? `Ya, saya masih bekerja di sana.` : `Tidak, saya sudah tidak bekerja di sana lagi.`)}
+          ${renderQACard(`m2_q11`, `Q11`, `Are you currently working?`, `Apakah Anda sedang bekerja saat ini?`, p.currWorkingEn, p.currWorkingId)}
+          <h3 class="sub-head" style="margin-top:var(--space-md);">D. Describing Previous Jobs in Detail</h3>
+          ${renderQACard(`m2_q12`, `DETAIL`, `Can you describe your work in detail?`, `Bisakah Anda menjelaskan pekerjaan Anda secara detail?`,
+            `First, as a mechanic assistant, I helped senior mechanics repair and maintain cars. I did regular servicing and changed engine oil. I also helped check car problems. Second, as a car polishing assistant, I helped polish cars and clean their surfaces. I also helped remove paint scratches and apply protective coatings.`,
+            `Pertama, sebagai asisten mekanik, saya membantu mekanik senior memperbaiki dan merawat mobil. Saya melakukan servis rutin dan mengganti oli mesin. Saya juga membantu memeriksa masalah pada mobil. Kedua, sebagai asisten poles mobil, saya membantu memoles mobil dan membersihkan permukaannya. Saya juga membantu menghilangkan goresan pada cat dan mengaplikasikan lapisan pelindung.`,
+            `Sesuaikan uraian tugas ini dengan pengalaman kerja asli Anda.`)}
+        </section>
+        <section class="aside-box">
+          <h3 class="sub-head">E. Work Experience Vocabulary (15 Kata Penting)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>English</th><th>Indonesian</th><th>Listen</th></tr></thead>
+              <tbody>
+                ${vocab.map(v => `<tr><td><strong>${v[0]}</strong></td><td>${v[1]}</td><td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`${v[0]}\`, false)">Listen</button></td></tr>`).join(``)}
+              </tbody>
+            </table>
+          </div>
+        </section>
+        ${renderChoiceActivity(`m2_past_present`, `Activity 1: Past or Present?`, `Tentukan apakah kalimat berikut menceritakan pekerjaan masa lalu (Past) atau pekerjaan sekarang (Present).`, [
+          { prompt: `"I worked at Honda Pacific from 2018 to 2023."`, options: [`Past (Pekerjaan dahulu)`, `Present (Pekerjaan sekarang)`], correct: 0, fbOk: `Benar! Kata "worked" (akhiran -ed) menunjukkan masa lalu.`, fbErr: `Perhatikan kata "worked" dan tahun 2018 to 2023 — ini masa lalu (Past).` },
+          { prompt: `"I currently work as a mechanic assistant."`, options: [`Past (Pekerjaan dahulu)`, `Present (Pekerjaan sekarang)`], correct: 1, fbOk: `Tepat! "currently work" artinya bekerja saat ini.`, fbErr: `"Currently work" berarti saat ini masih bekerja (Present).` },
+          { prompt: `"I was a car polishing assistant."`, options: [`Past (Pekerjaan dahulu)`, `Present (Pekerjaan sekarang)`], correct: 0, fbOk: `Benar! "was" adalah bentuk lampau dari "am".`, fbErr: `Kata "was" berarti dahulu (Past).` },
+          { prompt: `"I have worked here for two years."`, options: [`Past (Sudah berhenti)`, `Present Perfect (Masih bekerja sampai sekarang)`], correct: 1, fbOk: `Betul! "have worked" dipakai jika Anda masih bekerja di sana.`, fbErr: `"have worked" menunjukkan pengalaman yang masih berlangsung sampai sekarang.` }
+        ])}
+        ${renderChoiceActivity(`m2_choose_q`, `Activity 2: Choose the Correct Question`, `Pilih pertanyaan pewawancara yang tepat sesuai situasinya.`, [
+          { prompt: `Situasi: Pewawancara ingin tahu perusahaan lama tempat Anda bekerja tahun 2019.`, options: [`Where did you work before?`, `Where do you work now?`], correct: 0, fbOk: `Benar! Gunakan "did you work before?" untuk pekerjaan lama.`, fbErr: `Karena menanyakan tahun 2019 (masa lalu), pertanyaannya memakai "did you work before?".` },
+          { prompt: `Situasi: Pewawancara ingin tahu posisi Anda saat ini.`, options: [`What was your previous job?`, `What is your current job?`], correct: 1, fbOk: `Benar! "current job" = pekerjaan sekarang.`, fbErr: `"Previous job" artinya pekerjaan lama. Untuk saat ini gunakan "current job".` },
+          { prompt: `Situasi: Anda tahu bahwa tata bahasa Inggris melarang kata kerja lampau setelah "did". Mana pertanyaan yang benar?`, options: [`When did you worked there?`, `When did you work there?`], correct: 1, fbOk: `Mantap! Setelah "did", kata kerja kembali ke bentuk pertama: "work".`, fbErr: `Ingat aturan: setelah "did", jangan pakai "-ed". Gunakan "When did you work there?".` }
+        ])}
+        <section class="activity-box">
+          <div class="activity-header">
+            <div>
+              <span class="tag ${appState.completedActivities[`m2_fill_verbs`] ? `tag-ok` : ``}">Activity 3: Complete the Sentence</span>
+              <h3 class="sub-head" style="margin-top:0.35rem;">Pilih Kata Kerja yang Tepat (worked, work, was, am, have worked)</h3>
+              <p class="qa-id">Pilih kata kerja yang sesuai waktu kalimatnya, lalu klik Check Answers.</p>
+            </div>
+          </div>
+          <div style="display:grid;gap:var(--space-sm);">
+            <div class="field">
+              <label for="m2v-1">1. In 2020, I ______ at a car workshop. (Masa lalu)</label>
+              <select class="select" id="m2v-1"><option value="">-- Choose --</option><option value="worked">worked</option><option value="work">work</option><option value="am">am</option></select>
+            </div>
+            <div class="field">
+              <label for="m2v-2">2. Right now, I ______ as a mechanic assistant. (Sekarang)</label>
+              <select class="select" id="m2v-2"><option value="">-- Choose --</option><option value="was">was</option><option value="work">work</option><option value="worked">worked</option></select>
+            </div>
+            <div class="field">
+              <label for="m2v-3">3. Before, I ______ a car polishing assistant. (Masa lalu)</label>
+              <select class="select" id="m2v-3"><option value="">-- Choose --</option><option value="am">am</option><option value="was">was</option><option value="work">work</option></select>
+            </div>
+            <div class="field">
+              <label for="m2v-4">4. Today, I ______ ready to learn new things. (Sekarang)</label>
+              <select class="select" id="m2v-4"><option value="">-- Choose --</option><option value="was">was</option><option value="am">am</option><option value="worked">worked</option></select>
+            </div>
+            <div class="field">
+              <label for="m2v-5">5. I ______ at my current company for two years. (Masih bekerja sampai sekarang)</label>
+              <select class="select" id="m2v-5"><option value="">-- Choose --</option><option value="have worked">have worked</option><option value="was">was</option><option value="worked">worked</option></select>
+            </div>
+          </div>
+          <div><button type="button" class="btn" onclick="checkM2Verbs()">Check Answers</button></div>
+          <div id="fb-m2-verbs" class="feedback-banner"></div>
+        </section>
+        <section class="activity-box">
+          <div class="activity-header">
+            <div>
+              <span class="tag ${appState.completedActivities[`m2_builder`] ? `tag-ok` : ``}">Activity 4 &amp; 5: Employment Timeline &amp; Work History Builder</span>
+              <h3 class="sub-head" style="margin-top:0.35rem;">Susun Garis Waktu &amp; Ringkasan Pengalaman Kerja Anda</h3>
+              <p class="qa-id">Isi atau ubah riwayat kerja Anda di bawah ini untuk melihat timeline dan membuat paragraf bahasa Inggris siap baca.</p>
+            </div>
+          </div>
+          <div class="timeline-bar">
+            <div class="tl-item">
+              <div class="tl-years">${escapeHtml(p.prevDates)}</div>
+              <div class="tl-track past"><strong>Past Job:</strong> ${escapeHtml(p.prevJob)} at ${escapeHtml(p.prevComp)} (${escapeHtml(p.prevYears)} years)</div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-years">Current Status</div>
+              <div class="tl-track">${appState.profile.currStatus === `yes` ? `<strong>Current Job:</strong> ${escapeHtml(p.currJob)} at ${escapeHtml(p.currComp)} (${escapeHtml(p.currYears)})` : `<strong>Currently:</strong> Not working now (Siap berangkat ke Slovakia)`}</div>
+            </div>
+          </div>
+          <div class="field">
+            <label for="m2-resp-input">Main Responsibilities / Tugas Utama Anda (English):</label>
+            <input class="input" id="m2-resp-input" type="text" placeholder="e.g. repair cars, change engine oil, and check vehicle conditions" value="${escapeHtml(appState.workHistoryText || ``)}">
+          </div>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+            <button type="button" class="btn" onclick="generateWorkHistory()">Build My Work History</button>
+          </div>
+          <div id="fb-m2-history" class="feedback-banner"></div>
+        </section>
+        ${renderFooterNav(`m1`, `m3`, `Next: Module 03 — Company & Job`)}
+      `;
+    }
+    function checkM2Verbs() {
+      const ans = { 'm2v-1': `worked`, 'm2v-2': `work`, 'm2v-3': `was`, 'm2v-4': `am`, 'm2v-5': `have worked` };
+      let ok = 0;
+      for (const id in ans) {
+        const el = document.getElementById(id);
+        if (el && el.value === ans[id]) ok++;
+      }
+      const fb = document.getElementById(`fb-m2-verbs`);
+      if (!fb) return;
+      if (ok === 5) {
+        fb.textContent = `Sempurna (5/5)! Anda sudah paham perbedaan waktu kerja lampau (worked/was) dan sekarang (work/am/have worked).`;
+        fb.className = `feedback-banner is-visible ok`;
+        appState.completedActivities[`m2_fill_verbs`] = true;
+        saveAppState();
+      } else {
+        fb.textContent = `Benar ${ok}/5. Ingat: "worked" & "was" untuk masa lalu; "work" & "am" untuk sekarang; "have worked" jika masih bekerja sampai sekarang.`;
+        fb.className = `feedback-banner is-visible warn`;
+      }
+    }
+    function generateWorkHistory() {
+      const el = document.getElementById(`m2-resp-input`);
+      const fb = document.getElementById(`fb-m2-history`);
+      if (!el || !fb) return;
+      const resp = el.value.trim() || `help repair and maintain cars`;
+      appState.workHistoryText = resp;
+      const p = getPersonalizedAnswers();
+      const text = `Previously, I worked as a ${p.prevJob} at ${p.prevComp} for ${p.prevYears} years, from ${p.prevDates}. In that job, I helped ${resp}. ${p.currWorkingEn}`;
+      fb.innerHTML = `Ringkasan Riwayat Kerja Anda:<br><strong>"${escapeHtml(text)}"</strong> <button type="button" class="btn btn-secondary btn-sm" style="margin-top:0.4rem;" onclick="speakText(\`${text.replace(/`/g, ``)}\`, false)">Listen</button>`;
+      fb.className = `feedback-banner is-visible ok`;
+      appState.completedActivities[`m2_builder`] = true;
+      saveAppState();
+    }
+    // -------------------------------------------------------------------------
+    // MODULE 3 — COMPANY KNOWLEDGE & JOB DESCRIPTION
+    // -------------------------------------------------------------------------
+    function renderModule3() {
+      const comp = appState.profile.company || `Lear Corporation`;
+      const p = getPersonalizedAnswers();
+      return `
+        <section class="figure-card">
+          <div class="dossier-bar">
+            <span class="dossier-pill">MODULE 03</span>
+            <span class="dossier-meta">Company Knowledge &amp; Job Description</span>
+          </div>
+          <h2 class="section-head">Know Your Target Company &amp; Basic Tools</h2>
+          <p class="standfirst">Tujuan Belajar: Menjelaskan apa yang diproduksi perusahaan tujuan Anda serta tugas dan alat kerja yang Anda gunakan.</p>
+          <div class="callout-warn" style="margin-top:var(--space-md);">
+            <strong>Konfirmasi Perusahaan Wawancara Anda:</strong> Pilih perusahaan yang sesuai dengan wawancara Anda yang sebenarnya sebelum menghafal jawaban!<br>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.6rem;">
+              <button type="button" class="btn btn-sm ${comp === `Lear Corporation` ? `` : `btn-secondary`}" onclick="selectTargetCompany('Lear Corporation')">Option A: Lear Corporation</button>
+              <button type="button" class="btn btn-sm ${comp === `Stellantis` ? `` : `btn-secondary`}" onclick="selectTargetCompany('Stellantis')">Option B: Stellantis</button>
+            </div>
+          </div>
+        </section>
+        <section class="two-col">
+          <div class="figure-card" style="border-top:3px solid ${comp === `Lear Corporation` ? `var(--primary-container)` : `var(--outline-variant)`};">
+            <span class="qa-index">OPTION A — LEAR CORPORATION</span>
+            <h3 class="qa-en" style="margin-top:0.4rem;">What do you know about Lear and the job?</h3>
+            <p class="qa-id">Artinya: Apa yang Anda ketahui tentang Lear dan pekerjaan ini?</p>
+            <div class="answer-drawer" style="margin-top:var(--space-sm);">
+              <div class="answer-en">"Lear makes car seats. My job is to assemble car seat parts, check the quality, and follow safety rules."</div>
+              <div class="answer-id">Artinya: "Lear memproduksi jok mobil. Tugas saya adalah merakit bagian-bagian jok mobil, memeriksa kualitas, dan mengikuti aturan keselamatan."</div>
+              <button type="button" class="btn btn-secondary btn-sm" style="width:fit-content;" onclick="speakText(\`Lear makes car seats. My job is to assemble car seat parts, check the quality, and follow safety rules.\`, false)">Listen</button>
+            </div>
+          </div>
+          <div class="figure-card" style="border-top:3px solid ${comp === `Stellantis` ? `var(--primary-container)` : `var(--outline-variant)`};">
+            <span class="qa-index">OPTION B — STELLANTIS</span>
+            <h3 class="qa-en" style="margin-top:0.4rem;">What do you know about Stellantis and the job?</h3>
+            <p class="qa-id">Artinya: Apa yang Anda ketahui tentang Stellantis dan pekerjaan ini?</p>
+            <div class="answer-drawer" style="margin-top:var(--space-sm);">
+              <div class="answer-en">"Stellantis makes cars under different brands, such as Peugeot, Citroën, and Opel. My job is to assemble car parts, check the products, and follow safety rules."</div>
+              <div class="answer-id">Artinya: "Stellantis memproduksi mobil dengan berbagai merek, seperti Peugeot, Citroën, dan Opel. Tugas saya adalah merakit komponen mobil, memeriksa produk, dan mengikuti aturan keselamatan."</div>
+              <button type="button" class="btn btn-secondary btn-sm" style="width:fit-content;" onclick="speakText(\`Stellantis makes cars under different brands, such as Peugeot, Citroen, and Opel. My job is to assemble car parts, check the products, and follow safety rules.\`, false)">Listen</button>
+            </div>
+          </div>
+        </section>
+        <section class="figure-card">
+          <h3 class="sub-head">Tools Vocabulary (Alat Kerja Dasar)</h3>
+          <div class="card-grid">
+            <div class="illus-card">
+              ${svgToolIcon(`screwdriver`)}
+              <strong>Screwdriver</strong>
+              <span class="qa-id">Artinya: Obeng</span>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`Screwdriver\`, false)">Listen</button>
+            </div>
+            <div class="illus-card">
+              ${svgToolIcon(`wrench`)}
+              <strong>Wrench</strong>
+              <span class="qa-id">Artinya: Kunci pas / kunci</span>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`Wrench\`, false)">Listen</button>
+            </div>
+            <div class="illus-card">
+              ${svgToolIcon(`drill`)}
+              <strong>Drill</strong>
+              <span class="qa-id">Artinya: Bor</span>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`Drill\`, false)">Listen</button>
+            </div>
+          </div>
+        </section>
+        <section style="display:grid;gap:var(--space-md);">
+          <h3 class="sub-head">Questions About Job Responsibilities</h3>
+          ${renderQACard(`m3_q1`, `Q01`, `What do you do at your job?`, `Apa yang Anda lakukan di pekerjaan Anda?`, `I maintain and repair vehicles.`, `Saya merawat dan memperbaiki kendaraan.`)}
+          ${renderQACard(`m3_q2`, `Q02`, `What are your responsibilities?`, `Apa tanggung jawab pekerjaan Anda?`, `I check vehicle conditions and help repair vehicles.`, `Saya memeriksa kondisi kendaraan dan membantu memperbaiki kendaraan.`)}
+          ${renderQACard(`m3_q3`, `Q03`, `What tools do you use?`, `Alat apa yang Anda gunakan?`, `I use basic tools, such as a screwdriver, wrench, and drill.`, `Saya menggunakan alat-alat dasar, seperti obeng, kunci pas, dan bor.`)}
+          ${renderQACard(`m3_q4`, `Q04`, `Can you work in a team?`, `Apakah Anda bisa bekerja dalam tim?`, `Yes, I can work well in a team.`, `Ya, saya bisa bekerja dengan baik dalam tim.`)}
+          ${renderQACard(`m3_q5`, `Q05`, `Are you willing to learn new things?`, `Apakah Anda bersedia mempelajari hal-hal baru?`, `Yes, I am willing to learn.`, `Ya, saya bersedia belajar.`)}
+        </section>
+        <section class="aside-box">
+          <h3 class="sub-head">Job-Related Vocabulary</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>English</th><th>Indonesian</th><th>Listen</th></tr></thead>
+              <tbody>
+                ${[
+                  [`Assemble`, `Merakit`], [`Car seat`, `Jok mobil`], [`Car parts`, `Komponen mobil`],
+                  [`Production`, `Produksi`], [`Production worker`, `Pekerja produksi`],
+                  [`Assembly worker`, `Pekerja perakitan`], [`Quality check`, `Pemeriksaan kualitas`],
+                  [`Safety rules`, `Aturan keselamatan`], [`Factory`, `Pabrik`], [`Product`, `Produk`]
+                ].map(v => `<tr><td><strong>${v[0]}</strong></td><td>${v[1]}</td><td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`${v[0]}\`, false)">Listen</button></td></tr>`).join(``)}
+              </tbody>
+            </table>
+          </div>
+        </section>
+        ${renderMatchingActivity(`m3_tools_match`, `Activity 1: Match Tools &amp; Job Vocabulary`, `Cocokkan nama alat &amp; istilah kerja bahasa Inggris dengan artinya dalam bahasa Indonesia.`, [
+          { left: `Screwdriver`, right: `Obeng` },
+          { left: `Wrench`, right: `Kunci pas / kunci` },
+          { left: `Drill`, right: `Bor` },
+          { left: `Assemble`, right: `Merakit` },
+          { left: `Quality check`, right: `Pemeriksaan kualitas` },
+          { left: `Safety rules`, right: `Aturan keselamatan` }
+        ])}
+        ${renderChoiceActivity(`m3_comp_quiz`, `Activity 2: Choose the Correct Company Answer`, `Pilih jawaban yang paling tepat tentang perusahaan dan pekerjaan di pabrik otomotif.`, [
+          { prompt: `Pewawancara dari Lear Corporation bertanya: "What do you know about Lear?"`, options: [`Lear makes car seats.`, `Lear makes bread and food.`, `Lear makes airplanes.`], correct: 0, fbOk: `Benar! Lear Corporation memproduksi jok mobil (car seats).`, fbErr: `Ingat: Lear memproduksi jok mobil ("Lear makes car seats.").` },
+          { prompt: `Pewawancara dari Stellantis bertanya: "What brands does Stellantis make?"`, options: [`Honda and Yamaha`, `Peugeot, Citroën, and Opel`, `Toyota and Suzuki`], correct: 1, fbOk: `Tepat! Stellantis memproduksi mobil seperti Peugeot, Citroën, dan Opel.`, fbErr: `Stellantis memproduksi Peugeot, Citroën, dan Opel.` },
+          { prompt: `Lengkapi kalimat: "My job is to ______ car parts, check quality, and follow safety rules."`, options: [`assemble`, `sleep`, `forget`], correct: 0, fbOk: `Bagus! "Assemble" berarti merakit.`, fbErr: `Kata yang tepat adalah "assemble" (merakit).` }
+        ])}
+        <section class="activity-box">
+          <div class="activity-header">
+            <div>
+              <span class="tag ${appState.completedActivities[`m3_mech_fill`] ? `tag-ok` : ``}">Activity 3: Complete a Mechanic's Job Description</span>
+              <h3 class="sub-head" style="margin-top:0.35rem;">Lengkapi Deskripsi Tugas Mekanik &amp; Peralatan</h3>
+              <p class="qa-id">Pilih kata yang tepat untuk melengkapi kalimat deskripsi pekerjaan berikut.</p>
+            </div>
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="m3f-1">1. I maintain and ______ vehicles.</label>
+              <select class="select" id="m3f-1"><option value="">-- Choose --</option><option value="repair">repair</option><option value="cook">cook</option></select>
+            </div>
+            <div class="field">
+              <label for="m3f-2">2. I check vehicle ______.</label>
+              <select class="select" id="m3f-2"><option value="">-- Choose --</option><option value="conditions">conditions</option><option value="books">books</option></select>
+            </div>
+            <div class="field">
+              <label for="m3f-3">3. I use basic tools, such as a ______, wrench, and drill.</label>
+              <select class="select" id="m3f-3"><option value="">-- Choose --</option><option value="screwdriver">screwdriver</option><option value="pillow">pillow</option></select>
+            </div>
+          </div>
+          <div><button type="button" class="btn" onclick="checkM3Fill()">Check Description</button></div>
+          <div id="fb-m3-fill" class="feedback-banner"></div>
+        </section>
+        ${renderFooterNav(`m2`, `m4`, `Next: Module 04 — Job Readiness`)}
+      `;
+    }
+    function checkM3Fill() {
+      const a1 = document.getElementById(`m3f-1`) ? document.getElementById(`m3f-1`).value : ``;
+      const a2 = document.getElementById(`m3f-2`) ? document.getElementById(`m3f-2`).value : ``;
+      const a3 = document.getElementById(`m3f-3`) ? document.getElementById(`m3f-3`).value : ``;
+      const fb = document.getElementById(`fb-m3-fill`);
+      if (!fb) return;
+      if (a1 === `repair` && a2 === `conditions` && a3 === `screwdriver`) {
+        fb.innerHTML = `Bagus! Deskripsi lengkap: <strong>"I maintain and repair vehicles. I check vehicle conditions. I use basic tools, such as a screwdriver, wrench, and drill."</strong>`;
+        fb.className = `feedback-banner is-visible ok`;
+        appState.completedActivities[`m3_mech_fill`] = true;
+        saveAppState();
+      } else {
+        fb.textContent = `Masih ada pilihan yang belum tepat. Coba periksa kembali arti: repair (memperbaiki), conditions (kondisi), screwdriver (obeng).`;
+        fb.className = `feedback-banner is-visible warn`;
+      }
+    }
+    // -------------------------------------------------------------------------
+    // MODULE 4 — JOB READINESS & WORKING CONDITIONS
+    // -------------------------------------------------------------------------
+    function renderModule4() {
+      const readinessQs = [
+        [`m4_q1`, `Q01`, `Can you work in shifts?`, `Apakah Anda bisa bekerja dengan sistem shift?`, `Yes, I can work in shifts.`, `Ya, saya bisa bekerja dengan sistem shift.`, ``],
+        [`m4_q2`, `Q02`, `Can you work under pressure?`, `Apakah Anda bisa bekerja di bawah tekanan?`, `Yes, I can work under pressure.`, `Ya, saya bisa bekerja di bawah tekanan.`, ``],
+        [`m4_q3`, `Q03`, `Can you stand for a long time?`, `Apakah Anda bisa berdiri dalam waktu lama?`, `Yes, I can stand for a long time.`, `Ya, saya bisa berdiri dalam waktu lama.`, ``],
+        [`m4_q4`, `Q04`, `Are you willing to work overtime?`, `Apakah Anda bersedia bekerja lembur?`, `Yes, I am willing to work overtime.`, `Ya, saya bersedia bekerja lembur.`, ``],
+        [`m4_q5`, `Q05`, `Can you work 48 hours per week?`, `Apakah Anda bisa bekerja 48 jam per minggu?`, `Yes, I can.`, `Ya, saya bisa.`, `Hanya gunakan jawaban ini jika memang sesuai kondisi kerja dan kesanggupan Anda.`],
+        [`m4_q6`, `Q06`, `Are you willing to learn new things?`, `Apakah Anda bersedia mempelajari hal baru?`, `Yes, I am willing to learn.`, `Ya, saya bersedia belajar.`, ``],
+        [`m4_q7`, `Q07`, `Can you work in a team?`, `Apakah Anda bisa bekerja dalam tim?`, `Yes, I can work well in a team.`, `Ya, saya bisa bekerja dengan baik dalam tim.`, ``],
+        [`m4_q8`, `Q08`, `Are you willing to follow company rules?`, `Apakah Anda bersedia mengikuti peraturan perusahaan?`, `Yes, I am willing to follow company rules.`, `Ya, saya bersedia mengikuti peraturan perusahaan.`, ``],
+        [`m4_q9`, `Q09`, `Do you have experience in food production?`, `Apakah Anda memiliki pengalaman dalam produksi makanan?`, `No, I don't. However, I am willing to learn.`, `Tidak. Namun, saya bersedia belajar.`, `Kalimat ini sangat sopan jika Anda belum memiliki pengalaman di bidang tersebut.`],
+        [`m4_q10`, `Q10`, `Can you work in a cold room?`, `Apakah Anda bisa bekerja di ruangan dingin?`, `Yes, I am willing to work in a cold room.`, `Ya, saya bersedia bekerja di ruangan dingin.`, `Jawab dengan jujur sesuai kondisi kesehatan dan pekerjaan yang dilamar.`],
+        [`m4_q11`, `COMBINED`, `Are you ready to work in shifts, work under pressure, stand for a long time, work when production is busy, and follow company rules?`, `Apakah Anda siap bekerja shift, di bawah tekanan, berdiri lama, saat produksi sibuk, dan mengikuti peraturan perusahaan?`, `Yes, I am ready. I can work in shifts, work under pressure, and stand for a long time. I will follow the company rules.`, `Ya, saya siap. Saya bisa bekerja shift, bekerja di bawah tekanan, dan berdiri dalam waktu lama. Saya akan mengikuti peraturan perusahaan.`, ``],
+        [`m4_q12`, `EXPERIENCE`, `Have you ever worked in shifts or as a production worker or assembly worker?`, `Apakah Anda pernah bekerja dengan sistem shift atau sebagai pekerja produksi/perakitan?`, `No, I have not. However, I am willing to learn.`, `Belum pernah. Namun, saya bersedia belajar.`, `Jika pernah, jawab: "Yes, I have."`]
+      ];
+      return `
+        <section class="figure-card">
+          <div class="dossier-bar">
+            <span class="dossier-pill">MODULE 04</span>
+            <span class="dossier-meta">Job Readiness &amp; Working Conditions</span>
+          </div>
+          <h2 class="section-head">Shifts, Teamwork, Safety Rules &amp; Factory Conditions</h2>
+          <p class="standfirst">Tujuan Belajar: Menjawab pertanyaan tentang kesiapan fisik, kerja shift, lembur, aturan perusahaan, dan kejujuran jika belum punya pengalaman pabrik.</p>
+        </section>
+        <section class="aside-box">
+          <h3 class="sub-head">Sentence Patterns (Pola Kalimat Kesiapan Kerja)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Pattern</th><th>Example</th><th>Indonesian Meaning</th></tr></thead>
+              <tbody>
+                <tr><td><strong>I can + verb</strong></td><td>I can work in shifts.</td><td>Saya bisa bekerja sistem shift.</td></tr>
+                <tr><td><strong>I am willing to + verb</strong></td><td>I am willing to learn.</td><td>Saya bersedia belajar.</td></tr>
+                <tr><td><strong>I have experience in + noun</strong></td><td>I have experience in automotive work.</td><td>Saya punya pengalaman di bidang otomotif.</td></tr>
+                <tr><td><strong>I have never + past participle</strong></td><td>I have never worked in a factory.</td><td>Saya belum pernah bekerja di pabrik.</td></tr>
+                <tr><td><strong>I will + verb</strong></td><td>I will follow company rules.</td><td>Saya akan mengikuti aturan perusahaan.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section style="display:grid;gap:var(--space-md);">
+          ${readinessQs.map(q => renderQACard(q[0], q[1], q[2], q[3], q[4], q[5], q[6])).join(``)}
+        </section>
+        ${renderChoiceActivity(`m4_situations`, `Activity 1: Workplace Situation Cards (Can You / Honest Response)`, `Pilih respon bahasa Inggris yang paling profesional dan jujur untuk setiap situasi pabrik berikut.`, [
+          { prompt: `Situasi: Anda belum pernah bekerja di produksi makanan, tapi Anda mau belajar.`, options: [`No, I don't. However, I am willing to learn.`, `Yes, I am a chef for ten years.`], correct: 0, fbOk: `Bagus! Jujur sekaligus menunjukkan kemauan belajar ("However, I am willing to learn").`, fbErr: `Jangan berbohong tentang pengalaman. Gunakan "No, I don't. However, I am willing to learn."` },
+          { prompt: `Situasi: Supervisor bertanya apakah Anda bersedia lembur jika target produksi tinggi.`, options: [`Yes, I am willing to work overtime.`, `No, I will go home early.`], correct: 0, fbOk: `Tepat! "overtime" berarti lembur.`, fbErr: `Jawaban yang tepat adalah "Yes, I am willing to work overtime."` },
+          { prompt: `Situasi: Lengkapi jawaban: "I can stand for a long time and I will follow company ______."`, options: [`rules`, `chairs`, `shoes`], correct: 0, fbOk: `Benar! "company rules" = peraturan perusahaan.`, fbErr: `Kata yang benar adalah "rules" (peraturan).` },
+          { prompt: `Situasi: Lengkapi kalimat: "Yes, I can work under ______."`, options: [`pressure`, `table`, `sleep`], correct: 0, fbOk: `Mantap! "work under pressure" = bekerja di bawah tekanan.`, fbErr: `Istilah yang benar adalah "under pressure".` }
+        ])}
+        ${renderFlashcardPractice(`m4`, `Activity 2: Quick Response Challenge`, `Berlatih menjawab pertanyaan kesiapan kerja dengan cepat dan jelas.`, [
+          { en: `Can you work in shifts?`, id: `Apakah Anda bisa bekerja shift?`, ansEn: `Yes, I can work in shifts.`, ansId: `Ya, saya bisa bekerja shift.` },
+          { en: `Can you stand for a long time?`, id: `Apakah Anda bisa berdiri lama?`, ansEn: `Yes, I can stand for a long time.`, ansId: `Ya, saya bisa berdiri dalam waktu lama.` },
+          { en: `Are you willing to work overtime?`, id: `Apakah Anda bersedia lembur?`, ansEn: `Yes, I am willing to work overtime.`, ansId: `Ya, saya bersedia lembur.` },
+          { en: `Have you ever worked as an assembly worker?`, id: `Apakah Anda pernah bekerja sebagai pekerja perakitan?`, ansEn: `No, I have not. However, I am willing to learn.`, ansId: `Belum pernah. Namun, saya bersedia belajar.` }
+        ])}
+        ${renderFooterNav(`m3`, `m5`, `Next: Module 05 — Salary & Slovakia`)}
+      `;
+    }
+    // -------------------------------------------------------------------------
+    // MODULE 5 — SALARY AND SLOVAKIA
+    // -------------------------------------------------------------------------
+    function renderModule5() {
+      const p = getPersonalizedAnswers();
+      return `
+        <section class="figure-card">
+          <div class="dossier-bar">
+            <span class="dossier-pill">MODULE 05</span>
+            <span class="dossier-meta">Salary Expectations &amp; Slovakia Motivation</span>
+          </div>
+          <h2 class="section-head">Discussing Salary, Slovakia &amp; Contract Commitment</h2>
+          <p class="standfirst">Tujuan Belajar: Menjelaskan gaji sebelumnya, ekspektasi gaji dalam Euro, alasan memilih Slovakia, dan kesediaan bekerja sesuai kontrak.</p>
+        </section>
+        <section class="two-col">
+          <div style="display:grid;gap:var(--space-md);">
+            <h3 class="sub-head">A. Salary Questions (Pertanyaan Gaji)</h3>
+            ${renderQACard(`m5_q1`, `Q01`, `How much salary did you get in Indonesia?`, `Berapa gaji yang Anda dapatkan di Indonesia?`,
+              `My previous salary was ${p.prevSal}.`,
+              `Gaji saya sebelumnya adalah ${p.prevSal}.`,
+              `Angka contoh (3 juta rupiah / 150 euro) bukan angka wajib — ganti dengan gaji asli Anda di menu Profil.`)}
+            ${renderQACard(`m5_q2`, `Q02`, `What is your salary expectation?`, `Berapa ekspektasi gaji Anda?`,
+              `My expected salary is ${p.expSal}.`,
+              `Ekspektasi gaji saya adalah ${p.expSal}.`,
+              `Ganti dengan ekspektasi gaji yang Anda ajukan secara nyata.`)}
+            <h3 class="sub-head" style="margin-top:var(--space-sm);">B &amp; C. Slovakia, Contract &amp; Height</h3>
+            ${renderQACard(`m5_q3`, `Q03`, `What do you know about Slovakia, and why do you want to work there?`, `Apa yang Anda ketahui tentang Slovakia, dan mengapa Anda ingin bekerja di sana?`,
+              `Slovakia is famous for its automotive industry. I want to work there to improve my skills and gain international work experience in the automotive field.`,
+              `Slovakia terkenal dengan industri otomotifnya. Saya ingin bekerja di sana untuk meningkatkan keterampilan dan mendapatkan pengalaman kerja internasional di bidang otomotif.`)}
+            ${renderQACard(`m5_q4`, `Q04`, `Why do you want to work abroad?`, `Mengapa Anda ingin bekerja di luar negeri?`,
+              `I want to improve my skills and gain international work experience.`,
+              `Saya ingin meningkatkan keterampilan dan mendapatkan pengalaman kerja internasional.`)}
+            ${renderQACard(`m5_q5`, `Q05`, `How long do you want to stay in Slovakia? If the company needs you longer, are you willing to stay?`, `Berapa lama Anda ingin tinggal di Slovakia? Jika perusahaan membutuhkan lebih lama, apakah Anda bersedia?`,
+              `I will work according to my contract. If the company needs me longer, I am willing to stay.`,
+              `Saya akan bekerja sesuai kontrak saya. Jika perusahaan membutuhkan saya lebih lama, saya bersedia untuk tinggal lebih lama.`)}
+            ${renderQACard(`m5_q6`, `Q06`, `How tall are you?`, `Berapa tinggi badan Anda?`,
+              `I am ${p.height} centimeters tall.`,
+              `Tinggi saya ${p.height} sentimeter.`,
+              `Edit tinggi badan asli Anda di menu Profil.`)}
+          </div>
+          <aside style="display:grid;gap:var(--space-md);">
+            <div class="illus-card">
+              ${svgSlovakiaBadge()}
+              <strong>Why Slovakia?</strong>
+              <p class="qa-id">Slovakia adalah salah satu pusat industri otomotif terbesar di Eropa (memproduksi mobil per kapita tertinggi di dunia), rumah bagi pabrik otomotif seperti Stellantis dan pemasok komponen seperti Lear.</p>
+            </div>
+            <div class="aside-box">
+              <h3 class="sub-head">Salary Vocabulary</h3>
+              <ul style="margin:0;padding-left:1.2rem;display:grid;gap:0.4rem;">
+                <li><strong>Previous salary</strong> = gaji sebelumnya</li>
+                <li><strong>Salary expectation</strong> = ekspektasi gaji</li>
+                <li><strong>Per month</strong> = per bulan</li>
+                <li><strong>Around</strong> = sekitar</li>
+                <li><strong>Euros</strong> = euro</li>
+              </ul>
+            </div>
+          </aside>
+        </section>
+        ${renderMatchingActivity(`m5_sal_match`, `Activity 1: Match Salary Vocabulary`, `Cocokkan istilah gaji bahasa Inggris dengan artinya dalam bahasa Indonesia.`, [
+          { left: `Previous salary`, right: `Gaji sebelumnya` },
+          { left: `Salary expectation`, right: `Ekspektasi gaji` },
+          { left: `Per month`, right: `Per bulan` },
+          { left: `Around`, right: `Sekitar` },
+          { left: `According to my contract`, right: `Sesuai dengan kontrak saya` }
+        ])}
+        ${renderChoiceActivity(`m5_stay_quiz`, `Activity 2: Slovakia &amp; Contract Choices`, `Pilih jawaban terbaik untuk pertanyaan mengenai Slovakia dan kontrak kerja.`, [
+          { prompt: `Pewawancara: "What is Slovakia famous for?"`, options: [`Its automotive industry`, `Its tropical beaches`], correct: 0, fbOk: `Benar! Slovakia terkenal dengan industri otomotifnya.`, fbErr: `Slovakia terkenal dengan industri otomotifnya ("automotive industry").` },
+          { prompt: `Pewawancara: "If the company needs you longer, are you willing to stay?"`, options: [`I will work according to my contract. If the company needs me longer, I am willing to stay.`, `I don't know, maybe one week.`], correct: 0, fbOk: `Jawaban yang sangat sopan dan profesional!`, fbErr: `Gunakan jawaban "I will work according to my contract..."` },
+          { prompt: `Pewawancara: "How tall are you?"`, options: [`I am 170 centimeters old.`, `I am 170 centimeters tall.`], correct: 1, fbOk: `Benar! Gunakan "centimeters tall" untuk tinggi badan, bukan "old".`, fbErr: `"Old" untuk umur, sedangkan untuk tinggi badan gunakan "tall".` }
+        ])}
+        <section class="activity-box">
+          <div class="activity-header">
+            <div>
+              <span class="tag ${appState.completedActivities[`m5_sal_fill`] ? `tag-ok` : ``}">Activity 3: Complete Salary-Related Answers</span>
+              <h3 class="sub-head" style="margin-top:0.35rem;">Lengkapi Jawaban Gaji Anda Sendiri</h3>
+              <p class="qa-id">Masukkan gaji asli Anda sebelumnya dan ekspektasi gaji Anda, lalu cek kalimat lengkapnya.</p>
+            </div>
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="m5f-prev">My previous salary was ... (Rupiah / Euro per month)</label>
+              <input class="input" id="m5f-prev" type="text" placeholder="e.g. 4 million rupiah per month" value="${escapeHtml(p.prevSal.startsWith(`[`) ? `` : p.prevSal)}">
+            </div>
+            <div class="field">
+              <label for="m5f-exp">My expected salary is ... (Euros per month)</label>
+              <input class="input" id="m5f-exp" type="text" placeholder="e.g. 1,000 euros per month" value="${escapeHtml(p.expSal.startsWith(`[`) ? `` : p.expSal)}">
+            </div>
+          </div>
+          <div><button type="button" class="btn" onclick="checkM5Fill()">Check &amp; Listen Salary Answers</button></div>
+          <div id="fb-m5-fill" class="feedback-banner"></div>
+        </section>
+        ${renderFooterNav(`m4`, `m6`, `Next: Module 06 — Useful Expressions`)}
+      `;
+    }
+    function checkM5Fill() {
+      const prev = document.getElementById(`m5f-prev`) ? document.getElementById(`m5f-prev`).value.trim() : ``;
+      const exp = document.getElementById(`m5f-exp`) ? document.getElementById(`m5f-exp`).value.trim() : ``;
+      const fb = document.getElementById(`fb-m5-fill`);
+      if (!fb) return;
+      if (!prev || !exp) {
+        fb.textContent = `Mohon isi kedua kolom gaji terlebih dahulu.`;
+        fb.className = `feedback-banner is-visible warn`;
+        return;
+      }
+      const s = `My previous salary was ${prev}. My expected salary is ${exp}.`;
+      fb.innerHTML = `Bagus! Jawaban gaji Anda: <strong>"${escapeHtml(s)}"</strong> <button type="button" class="btn btn-secondary btn-sm" style="margin-left:0.5rem;" onclick="speakText(\`${s.replace(/`/g, ``)}\`, false)">Listen</button>`;
+      fb.className = `feedback-banner is-visible ok`;
+      appState.completedActivities[`m5_sal_fill`] = true;
+      saveAppState();
+    }
+    // -------------------------------------------------------------------------
+    // MODULE 6 — USEFUL EXPRESSIONS & SENSITIVE QUESTION
+    // -------------------------------------------------------------------------
+    function renderModule6() {
+      const exprs = [
+        [`Ask to repeat (Minta ulangi)`, `Could you repeat the question, please?`, `Bisakah Anda mengulangi pertanyaannya?`],
+        [`Ask to speak slowly (Minta pelan)`, `Could you speak more slowly, please?`, `Bisakah Anda berbicara lebih pelan?`],
+        [`Need time to think (Butuh waktu berpikir)`, `Let me think for a moment.`, `Izinkan saya berpikir sebentar.`],
+        [`Do not understand (Tidak mengerti)`, `I don't understand.`, `Saya tidak mengerti.`],
+        [`Ask for clarification (Minta penjelasan)`, `Could you explain that, please?`, `Bisakah Anda menjelaskan itu?`],
+        [`End politely (Mengakhiri dengan sopan)`, `Thank you for the opportunity.`, `Terima kasih atas kesempatannya.`]
+      ];
+      return `
+        <section class="figure-card">
+          <div class="dossier-bar">
+            <span class="dossier-pill">MODULE 06</span>
+            <span class="dossier-meta">Useful Expressions During an Interview</span>
+          </div>
+          <h2 class="section-head">What to Say When You Don't Understand</h2>
+          <p class="standfirst">Tujuan Belajar: Meminta pewawancara mengulangi atau memperlambat suara dengan sopan — jauh lebih baik daripada diam atau menebak-nebak!</p>
+        </section>
+        <section class="figure-card">
+          <h3 class="sub-head">6 Essential Polite Expressions (Ungkapan Wajib Hafal)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Situation</th><th>English Expression</th><th>Indonesian</th><th>Audio</th></tr></thead>
+              <tbody>
+                ${exprs.map(e => `<tr>
+                  <td>${e[0]}</td>
+                  <td><strong>"${e[1]}"</strong></td>
+                  <td>${e[2]}</td>
+                  <td><button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`${e[1]}\`, false)">Listen</button></td>
+                </tr>`).join(``)}
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="figure-card">
+          <div class="dossier-bar">
+            <span class="dossier-pill">SENSITIVE TOPIC</span>
+            <span class="dossier-meta">Jawab Dengan Jujur &amp; Memahami Aturan Kerja</span>
+          </div>
+          ${renderQACard(`m6_q1`, `PERSONAL`, `Will you pray during work hours?`, `Apakah Anda akan berdoa atau salat selama jam kerja?`,
+            `No, I will not. I will focus on my work.`,
+            `Tidak, saya tidak akan. Saya akan fokus pada pekerjaan saya.`,
+            `CATATAN PENTING: Anda harus memahami maksud pertanyaan ini dan menjawab secara jujur sesuai keyakinan, kebutuhan ibadah Anda, serta aturan jam istirahat / jadwal kerja perusahaan yang sebenarnya. Jangan memberikan jawaban yang tidak sesuai dengan kebutuhan pribadi Anda.`)}
+        </section>
+        ${renderMatchingActivity(`m6_expr_match`, `Activity 1: Match Situations with Expressions`, `Cocokkan situasi wawancara dengan kalimat sopan yang tepat.`, [
+          { left: `Pewawancara berbicara terlalu cepat`, right: `Could you speak more slowly, please?` },
+          { left: `Anda kurang mendengar pertanyaannya`, right: `Could you repeat the question, please?` },
+          { left: `Anda butuh 3 detik untuk mengingat kosakata`, right: `Let me think for a moment.` },
+          { left: `Anda tidak paham maksud istilah sulit`, right: `Could you explain that, please?` },
+          { left: `Wawancara sudah selesai`, right: `Thank you for the opportunity.` }
+        ])}
+        ${renderChoiceActivity(`m6_listen_choose`, `Activity 2: Listen &amp; Choose the Right Response`, `Klik tombol Listen untuk mendengar pertanyaan cepat, lalu pilih respon terbaik jika Anda butuh bantuan.`, [
+          { prompt: `Klik Listen: Pewawancara berbicara cepat dan Anda tidak sempat menangkap kata-katanya.`, audio: `Have you ever assembled automotive upholstery components under high-pressure shift rotation?`, options: [`Could you speak more slowly, please?`, `I am 170 centimeters tall.`, `Yes, I am married.`], correct: 0, fbOk: `Tepat! Meminta berbicara lebih pelan menunjukkan komunikasi yang sopan.`, fbErr: `Jika kalimat terlalu cepat atau sulit, gunakan "Could you speak more slowly, please?".` },
+          { prompt: `Anda paham pertanyaannya, tapi butuh waktu sebentar sebelum menjawab.`, options: [`I don't understand.`, `Let me think for a moment.`, `Goodbye.`], correct: 1, fbOk: `Bagus! "Let me think for a moment." memberi Anda waktu berpikir.`, fbErr: `Gunakan "Let me think for a moment." jika butuh jeda berpikir.` }
+        ])}
+        ${renderFooterNav(`m5`, `m7`, `Next: Module 07 — Speaking Practice`)}
+      `;
+    }
+    // -------------------------------------------------------------------------
+    // MODULE 7 — SPEAKING PRACTICE
+    // -------------------------------------------------------------------------
+    const timerHandles = {};
+    function renderModule7() {
+      const p = getPersonalizedAnswers();
+      const quickFire = [
+        `Where did you work before?`, `Where do you work now?`,
+        `What was your previous job?`, `What is your current job?`,
+        `How long did you work there?`, `What were your responsibilities?`,
+        `What tools did you use?`, `Why do you want to work in Slovakia?`,
+        `Can you work under pressure?`, `Are you willing to work overtime?`,
+        `What is your salary expectation?`
+      ];
+      return `
+        <section class="figure-card">
+          <div class="dossier-bar">
+            <span class="dossier-pill">MODULE 07</span>
+            <span class="dossier-meta">Integrated Speaking Practice · Latihan Bicara Terpadu</span>
+          </div>
+          <h2 class="section-head">Combine Everything &amp; Speak With Confidence</h2>
+          <p class="standfirst">Tujuan Belajar: Menggabungkan perkenalan diri, riwayat kerja, dan motivasi Slovakia menjadi pidato singkat 30–60 detik.</p>
+        </section>
+        <section class="activity-box">
+          <div class="activity-header">
+            <div>
+              <span class="tag">Activity 1: Build Your Self-Introduction (30–45 Seconds)</span>
+              <h3 class="sub-head" style="margin-top:0.35rem;">Susun Perkenalan Diri Lengkap Anda</h3>
+              <p class="qa-id">Isi 7 poin di bawah, lalu klik <strong>Combine &amp; Listen</strong> untuk berlatih membacanya dengan timer 45 detik.</p>
+            </div>
+          </div>
+          <div class="form-grid">
+            <div class="field"><label for="m7-name">1. Your Name</label><input class="input" id="m7-name" value="${escapeHtml(p.name.startsWith(`[`) ? `` : p.name)}"></div>
+            <div class="field"><label for="m7-nat">2. Nationality</label><input class="input" id="m7-nat" value="Indonesia"></div>
+            <div class="field"><label for="m7-age">3. Age</label><input class="input" id="m7-age" value="${escapeHtml(p.age.startsWith(`[`) ? `` : p.age)}"></div>
+            <div class="field"><label for="m7-prev">4. Previous Job</label><input class="input" id="m7-prev" value="${escapeHtml(p.prevJob.startsWith(`[`) ? `` : p.prevJob)}"></div>
+            <div class="field"><label for="m7-curr">5. Current Job / Status</label><input class="input" id="m7-curr" value="${escapeHtml(appState.profile.currStatus === `yes` ? p.currJob : `not working now`)}"></div>
+            <div class="field"><label for="m7-exp">6. Total Experience</label><input class="input" id="m7-exp" value="${escapeHtml(p.prevYears.startsWith(`[`) ? `` : p.prevYears + ` years`)}"></div>
+            <div class="field"><label for="m7-why">7. Why Slovakia?</label><input class="input" id="m7-why" value="to improve my skills and gain international work experience"></div>
+          </div>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center;">
+            <button type="button" class="btn" onclick="buildFullIntro()">Combine &amp; Preview Script</button>
+            <button type="button" class="btn btn-gold" onclick="startTimer('t1', 45)">Start 45s Speaking Timer</button>
+            <span id="t1-display" class="qa-index" style="font-size:1rem;">45s</span>
+          </div>
+          <div id="m7-intro-out" class="feedback-banner"></div>
+        </section>
+        <section class="activity-box">
+          <div class="activity-header">
+            <div>
+              <span class="tag">Activity 2: Explain Your Previous Work (45–60 Seconds)</span>
+              <h3 class="sub-head" style="margin-top:0.35rem;">Latihan Menjelaskan Pekerjaan Sebelumnya Selama 1 Menit</h3>
+              <p class="qa-id">Gunakan kerangka kalimat di bawah ini dan bicaralah selama 45–60 detik sambil menyalakan timer.</p>
+            </div>
+            <div style="display:flex;gap:0.5rem;align-items:center;">
+              <button type="button" class="btn btn-gold btn-sm" onclick="startTimer('t2', 60)">Start 60s Timer</button>
+              <span id="t2-display" class="qa-index" style="font-size:1rem;">60s</span>
+            </div>
+          </div>
+          <div class="aside-box">
+            <ul style="margin:0;padding-left:1.2rem;display:grid;gap:0.35rem;">
+              <li>I worked as a <strong>${escapeHtml(p.prevJob)}</strong> ...</li>
+              <li>I worked at <strong>${escapeHtml(p.prevComp)}</strong> ...</li>
+              <li>I worked there for <strong>${escapeHtml(p.prevYears)} years</strong> ...</li>
+              <li>I helped ... <em>(contoh: senior mechanics repair and maintain cars)</em></li>
+              <li>I also ... <em>(contoh: changed engine oil and checked car problems)</em></li>
+              <li>My responsibilities included ... <em>(contoh: regular servicing and safety checks)</em></li>
+            </ul>
+          </div>
+        </section>
+        ${renderChoiceActivity(`m7_prev_curr`, `Activity 3: Previous vs. Current Job Question Match`, `Pilih pertanyaan yang tepat untuk menanyakan situasi kerja berikut.`, [
+          { prompt: `Asking about a previous company (Menanyakan perusahaan lama):`, options: [`Where did you work before?`, `Where do you work now?`], correct: 0 },
+          { prompt: `Asking about a current company (Menanyakan perusahaan sekarang):`, options: [`Where did you work before?`, `Where do you work now?`], correct: 1 },
+          { prompt: `Asking about a previous job position (Menanyakan posisi kerja lama):`, options: [`What was your previous job?`, `What is your current job?`], correct: 0 },
+          { prompt: `Asking how long someone has worked at their current company (Masih bekerja di sana):`, options: [`How long did you work there?`, `How long have you worked there?`], correct: 1 }
+        ])}
+        ${renderFlashcardPractice(`m7`, `Activity 4: Quick-Fire Interview Questions (11 Pertanyaan Cepat)`, `Jawab pertanyaan acak ini dengan suara keras sebelum membuka jawaban contoh.`,
+          quickFire.map(q => ({
+            en: q,
+            id: `Jawablah pertanyaan ini dengan kalimat pendek yang jelas dan jujur.`,
+            ansEn: getSampleAnswerForKey(q, p).en,
+            ansId: getSampleAnswerForKey(q, p).id
+          }))
+        )}
+        ${renderFooterNav(`m6`, `m8`, `Start Final Mock Interview (40 Questions)`)}
+      `;
+    }
+    function buildFullIntro() {
+      const g = id => (document.getElementById(id) ? document.getElementById(id).value.trim() : ``);
+      const out = document.getElementById(`m7-intro-out`);
+      if (!out) return;
+      const script = `Hello. My name is ${g(`m7-name`) || `[Name]`}. I am from ${g(`m7-nat`) || `Indonesia`}, and I am ${g(`m7-age`) || `[Age]`} years old. Previously, I worked as a ${g(`m7-prev`) || `[Previous Job]`} for ${g(`m7-exp`) || `[X years]`}. Currently, I am ${g(`m7-curr`) || `ready to work`}. I want to work in Slovakia ${g(`m7-why`) || `to improve my skills`}. Thank you.`;
+      out.innerHTML = `<strong>Skrip Perkenalan Anda:</strong><br>"${escapeHtml(script)}" <button type="button" class="btn btn-secondary btn-sm" style="margin-top:0.4rem;" onclick="speakText(\`${script.replace(/`/g, ``)}\`, false)">Listen Script</button>`;
+      out.className = `feedback-banner is-visible ok`;
+      appState.completedActivities[`m7_intro`] = true;
+      saveAppState();
+    }
+    function startTimer(timerId, seconds) {
+      if (timerHandles[timerId]) clearInterval(timerHandles[timerId]);
+      let left = seconds;
+      const disp = document.getElementById(`${timerId}-display`);
+      if (disp) disp.textContent = `${left}s`;
+      timerHandles[timerId] = setInterval(() => {
+        left--;
+        const d = document.getElementById(`${timerId}-display`);
+        if (!d) { clearInterval(timerHandles[timerId]); return; }
+        if (left <= 0) {
+          clearInterval(timerHandles[timerId]);
+          d.textContent = `Time's up!`;
+          appState.completedActivities[`m7_timer_${timerId}`] = true;
+          saveAppState();
+        } else {
+          d.textContent = `${left}s`;
+        }
+      }, 1000);
+    }
+    // =========================================================================
+    // MODULE 8 — FULL MOCK INTERVIEW (40 QUESTIONS + A1 EVALUATOR)
+    // =========================================================================
+    let speechRecInstance = null;
+    let isRecordingVoice = false;
+    function getSampleAnswerForKey(qText, p) {
+      const ql = qText.toLowerCase();
+      if (ql.includes(`tell me about yourself`)) return { en: `My name is ${p.name}. I am from Indonesia. I have ${p.prevYears} years of experience as a ${p.prevJob} at ${p.prevComp}.`, id: `Nama saya ${p.name}. Saya dari Indonesia. Pengalaman saya ${p.prevYears} tahun sebagai ${p.prevJob} di ${p.prevComp}.` };
+      if (ql.includes(`where are you from`)) return { en: `I am from Indonesia.`, id: `Saya berasal dari Indonesia.` };
+      if (ql.includes(`how old`)) return { en: `I am ${p.age} years old.`, id: `Umur saya ${p.age} tahun.` };
+      if (ql.includes(`married`)) return { en: p.maritalEn, id: p.maritalId };
+      if (ql.includes(`children`)) return { en: p.childEn, id: p.childId };
+      if (ql.includes(`supportive`)) return { en: `Yes, my family supports me.`, id: `Ya, keluarga saya mendukung saya.` };
+      if (ql.includes(`educational`)) return { en: `I have a ${p.edu}.`, id: `Saya memiliki latar belakang ${p.edu}.` };
+      if (ql.includes(`where did you work before`)) return { en: `I worked at ${p.prevComp}.`, id: `Saya bekerja di ${p.prevComp}.` };
+      if (ql.includes(`previous job`)) return { en: `I was a ${p.prevJob}.`, id: `Saya seorang ${p.prevJob}.` };
+      if (ql.includes(`how long did you work`)) return { en: `I worked there for ${p.prevYears} years.`, id: `Saya bekerja di sana selama ${p.prevYears} tahun.` };
+      if (ql.includes(`when did you work`)) return { en: `I worked there from ${p.prevDates}.`, id: `Saya bekerja di sana dari ${p.prevDates}.` };
+      if (ql.includes(`other work experience`)) return { en: `Yes, I also have experience as a car polishing assistant.`, id: `Ya, saya juga memiliki pengalaman lain (sesuaikan dengan pengalaman asli Anda).` };
+      if (ql.includes(`where do you work now`)) return { en: p.currWorkingEn, id: p.currWorkingId };
+      if (ql.includes(`current job`) && !ql.includes(`what do you do`)) return { en: appState.profile.currStatus === `yes` ? `I am a ${p.currJob}.` : `I am not working now. My previous job was a ${p.prevJob}.`, id: appState.profile.currStatus === `yes` ? `Saya seorang ${p.currJob}.` : `Saya sedang tidak bekerja sekarang.` };
+      if (ql.includes(`what do you do at your current`)) return { en: `I repair cars and help with maintenance.`, id: `Saya memperbaiki mobil dan membantu perawatan.` };
+      if (ql.includes(`how long have you worked`)) return { en: `I have worked there for ${p.currYears}.`, id: `Saya sudah bekerja di sana selama ${p.currYears}.` };
+      if (ql.includes(`still working`)) return { en: appState.profile.currStatus === `yes` ? `Yes, I am still working there.` : `No, I am not working there anymore.`, id: appState.profile.currStatus === `yes` ? `Ya, saya masih bekerja di sana.` : `Tidak, saya sudah tidak bekerja di sana.` };
+      if (ql.includes(`describe your previous`)) return { en: `As a ${p.prevJob}, I helped repair and maintain vehicles, changed engine oil, and checked problems.`, id: `Sebagai ${p.prevJob}, saya membantu memperbaiki dan merawat kendaraan, mengganti oli, dan memeriksa masalah.` };
+      if (ql.includes(`responsibilities`)) return { en: `I check vehicle conditions and help repair vehicles.`, id: `Saya memeriksa kondisi kendaraan dan membantu memperbaiki kendaraan.` };
+      if (ql.includes(`tools`)) return { en: `I use basic tools, such as a screwdriver, wrench, and drill.`, id: `Saya menggunakan alat dasar seperti obeng, kunci pas, dan bor.` };
+      if (ql.includes(`our company`) || ql.includes(`this job`)) return { en: p.companyKnowEn, id: p.companyKnowId };
+      if (ql.includes(`slovakia`)) return { en: `Slovakia is famous for its automotive industry. I want to work there to improve my skills and gain international work experience.`, id: `Slovakia terkenal dengan industri otomotifnya. Saya ingin bekerja di sana untuk meningkatkan keterampilan dan mendapat pengalaman internasional.` };
+      if (ql.includes(`work abroad`)) return { en: `I want to improve my skills and gain international work experience.`, id: `Saya ingin meningkatkan keterampilan dan mendapat pengalaman kerja internasional.` };
+      if (ql.includes(`shifts`)) return { en: `No, I have not. However, I am willing to learn. (Atau "Yes, I have." jika pernah)`, id: `Belum pernah, namun saya bersedia belajar.` };
+      if (ql.includes(`pressure`)) return { en: `Yes, I can work under pressure.`, id: `Ya, saya bisa bekerja di bawah tekanan.` };
+      if (ql.includes(`stand`)) return { en: `Yes, I can stand for a long time.`, id: `Ya, saya bisa berdiri dalam waktu lama.` };
+      if (ql.includes(`overtime`)) return { en: `Yes, I am willing to work overtime.`, id: `Ya, saya bersedia bekerja lembur.` };
+      if (ql.includes(`48 hours`)) return { en: `Yes, I can.`, id: `Ya, saya bisa (jawab sesuai kesanggupan Anda).` };
+      if (ql.includes(`learn new things`)) return { en: `Yes, I am willing to learn.`, id: `Ya, saya bersedia belajar.` };
+      if (ql.includes(`team`)) return { en: `Yes, I can work well in a team.`, id: `Ya, saya bisa bekerja dengan baik dalam tim.` };
+      if (ql.includes(`company rules`)) return { en: `Yes, I am willing to follow company rules.`, id: `Ya, saya bersedia mengikuti peraturan perusahaan.` };
+      if (ql.includes(`food production`)) return { en: `No, I don't. However, I am willing to learn.`, id: `Tidak, namun saya bersedia belajar.` };
+      if (ql.includes(`cold room`)) return { en: `Yes, I am willing to work in a cold room.`, id: `Ya, saya bersedia (jawab sesuai kondisi Anda).` };
+      if (ql.includes(`how much salary`)) return { en: `My previous salary was ${p.prevSal}.`, id: `Gaji saya sebelumnya ${p.prevSal}.` };
+      if (ql.includes(`salary expectation`)) return { en: `My expected salary is ${p.expSal}.`, id: `Ekspektasi gaji saya ${p.expSal}.` };
+      if (ql.includes(`how long do you want to stay`)) return { en: `I will work according to my contract. If the company needs me longer, I am willing to stay.`, id: `Saya akan bekerja sesuai kontrak. Jika perusahaan membutuhkan lebih lama, saya bersedia tinggal.` };
+      if (ql.includes(`tall`)) return { en: `I am ${p.height} centimeters tall.`, id: `Tinggi saya ${p.height} sentimeter.` };
+      if (ql.includes(`pray`)) return { en: `No, I will not. I will focus on my work. (Jawab jujur sesuai keyakinan & aturan jam istirahat perusahaan.)`, id: `Tidak, saya akan fokus pada pekerjaan saya (pastikan sesuai kebutuhan ibadah dan kesepakatan kerja Anda).` };
+      return { en: `Yes, thank you. When does the work start?`, id: `Ya, terima kasih. Kapan pekerjaan ini dimulai?` };
+    }
+    function getActiveMockList() {
+      const mode = appState.mockSession.mode || `full`;
+      if (mode === `quick`) return QUICK_INTERVIEW_INDICES.map(i => MOCK_QUESTIONS[i]);
+      if (mode === `flagged`) {
+        const list = MOCK_QUESTIONS.filter(q => appState.flaggedQuestions[q.id] || (appState.mockSession.evaluations[q.id] && appState.mockSession.evaluations[q.id].status === `practice`));
+        return list.length > 0 ? list : MOCK_QUESTIONS;
+      }
+      return MOCK_QUESTIONS;
+    }
+    function renderModule8() {
+      const list = getActiveMockList();
+      const idx = Math.min(appState.mockSession.index || 0, list.length - 1);
+      const q = list[idx];
+      const p = getPersonalizedAnswers();
+      const sample = getSampleAnswerForKey(q.en, p);
+      const savedAns = appState.mockSession.answers[q.id] || ``;
+      const evalRes = appState.mockSession.evaluations[q.id];
+      const isFlagged = !!appState.flaggedQuestions[q.id];
+      const allEvals = Object.values(appState.mockSession.evaluations || {});
+      const goodCount = allEvals.filter(e => e.status === `good`).length;
+      const partialCount = allEvals.filter(e => e.status === `partial`).length;
+      const practiceCount = allEvals.filter(e => e.status === `practice`).length;
+      const micSupported = (`SpeechRecognition` in window) || (`webkitSpeechRecognition` in window);
+      return `
+        <section class="figure-card">
+          <div class="dossier-bar">
+            <span class="dossier-pill">MODULE 08 — MOCK INTERVIEW</span>
+            <span class="dossier-meta">Target Company: ${escapeHtml(p.comp)} · ${list.length} Questions</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--space-sm);">
+            <div>
+              <h2 class="section-head">Realistic Job Interview Simulation</h2>
+              <p class="qa-id">Jawab satu pertanyaan dalam satu waktu (ketik atau gunakan suara). Evaluasi memprioritaskan komunikasi A1 yang jelas dan jujur.</p>
+            </div>
+            <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+              <button type="button" class="btn btn-sm ${appState.mockSession.mode === `full` ? `` : `btn-secondary`}" onclick="setMockMode('full')">Full (40 Q)</button>
+              <button type="button" class="btn btn-sm ${appState.mockSession.mode === `quick` ? `` : `btn-secondary`}" onclick="setMockMode('quick')">Quick (12 Q)</button>
+              <button type="button" class="btn btn-sm ${appState.mockSession.mode === `flagged` ? `` : `btn-secondary`}" onclick="setMockMode('flagged')">Review Queue</button>
+            </div>
+          </div>
+        </section>
+        <section class="mock-stage">
+          <div class="interviewer-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
+              <span class="qa-index">QUESTION ${idx + 1} OF ${list.length}</span>
+              <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="toggleMockIndo()">
+                  ${appState.mockSession.hideIndo ? `Show Indonesian` : `Hide Indonesian (Challenge)`}
+                </button>
+                <button type="button" class="btn btn-sm ${isFlagged ? `btn-gold` : `btn-secondary`}" onclick="toggleMockFlag('${q.id}')">
+                  <i data-lucide="bookmark" aria-hidden="true" style="width:14px;height:14px;"></i> ${isFlagged ? `Flagged` : `Flag`}
+                </button>
+              </div>
+            </div>
+            <div>
+              <div class="dossier-meta">Interviewer (Slovakia Hiring Manager):</div>
+              <h3 class="qa-en" style="font-size:1.4rem;margin-top:0.35rem;">"${escapeHtml(q.en)}"</h3>
+              ${!appState.mockSession.hideIndo ? `<p class="qa-id">Artinya: ${escapeHtml(q.id)}</p>` : `<p class="qa-id"><em>(Terjemahan disembunyikan — dengarkan audio atau baca perlahan)</em></p>`}
+            </div>
+            <div style="display:flex;gap:0.45rem;flex-wrap:wrap;">
+              <button type="button" class="btn btn-sm" onclick="speakText(\`${q.en.replace(/`/g, ``)}\`, false)">
+                <i data-lucide="volume-2" aria-hidden="true" style="width:15px;height:15px;"></i> Listen Question
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="useMockExpression('repeat', \`${q.en.replace(/`/g, ``)}\`)">
+                "Could you repeat, please?"
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="useMockExpression('slow', \`${q.en.replace(/`/g, ``)}\`)">
+                "Could you speak more slowly?"
+              </button>
+            </div>
+            <div id="mock-expr-feedback" class="feedback-banner"></div>
+            <div class="field">
+              <label for="mock-answer-box">Your Answer in English (Jawaban Anda):</label>
+              <textarea class="textarea" id="mock-answer-box" placeholder="Type your simple English answer here, or click Speak Answer..." oninput="saveMockDraft('${q.id}', this.value)">${escapeHtml(savedAns)}</textarea>
+            </div>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <button type="button" class="btn" onclick="submitMockAnswer('${q.id}', ${idx})">
+                <i data-lucide="check-circle" aria-hidden="true" style="width:16px;height:16px;"></i> Check My Answer
+              </button>
+              ${micSupported ? `<button type="button" class="btn btn-gold" id="mic-btn" onclick="toggleMockSpeechInput('${q.id}')">
+                <i data-lucide="mic" aria-hidden="true" style="width:16px;height:16px;"></i> ${isRecordingVoice ? `Stop Listening...` : `Speak Answer (Mic)`}
+              </button>` : ``}
+              <button type="button" class="btn btn-secondary" onclick="revealMockSuggested()">
+                Reveal Suggested Answer
+              </button>
+            </div>
+            ${evalRes ? `
+              <div class="feedback-banner is-visible ${evalRes.status === `good` ? `ok` : evalRes.status === `partial` ? `warn` : `err`}">
+                <strong>${escapeHtml(evalRes.headline)}</strong><br>
+                <span>${escapeHtml(evalRes.detail)}</span>
+                ${evalRes.grammarTip ? `<div style="margin-top:0.4rem;"><strong>Grammar Tip:</strong> ${escapeHtml(evalRes.grammarTip)}</div>` : ``}
+              </div>
+            ` : ``}
+            <div id="mock-suggested-box" class="answer-drawer hidden">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem;">
+                <span class="dossier-meta">Suggested Answer (Sesuai Profil Anda)</span>
+                <button type="button" class="btn btn-secondary btn-sm" onclick="speakText(\`${sample.en.replace(/`/g, ``)}\`, false)">Listen Sample</button>
+              </div>
+              <div class="answer-en">"${escapeHtml(sample.en)}"</div>
+              <div class="answer-id">Artinya: "${escapeHtml(sample.id)}"</div>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--outline-variant);padding-top:var(--space-md);">
+              <button type="button" class="btn btn-secondary btn-sm" ${idx === 0 ? `disabled` : ``} onclick="goToMockQuestion(${idx - 1})">Previous</button>
+              <button type="button" class="btn btn-sm" ${idx >= list.length - 1 ? `disabled` : ``} onclick="goToMockQuestion(${idx + 1})">Next Question</button>
+            </div>
+          </div>
+          <!-- SCORECARD & QUESTION MAP -->
+          <aside style="display:grid;gap:var(--space-md);">
+            <div class="figure-card">
+              <span class="dossier-pill">SCORECARD</span>
+              <h3 class="sub-head" style="margin-top:0.5rem;">Mock Interview Progress</h3>
+              <div class="quick-row"><span class="quick-label">Completed</span><span class="quick-val">${allEvals.length} / 40</span></div>
+              <div class="quick-row"><span class="quick-label">Good / Clear (Bagus)</span><span class="quick-val" style="color:var(--positive);">${goodCount}</span></div>
+              <div class="quick-row"><span class="quick-label">Partially Correct</span><span class="quick-val" style="color:var(--warning);">${partialCount}</span></div>
+              <div class="quick-row"><span class="quick-label">Needs Practice</span><span class="quick-val" style="color:var(--error);">${practiceCount}</span></div>
+              <div style="margin-top:var(--space-md);display:flex;gap:0.4rem;flex-wrap:wrap;">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="navigateTo('m9')">View Final Report &amp; Review</button>
+                <button type="button" class="btn btn-secondary btn-sm" onclick="resetMockSession(this)">Reset Mock</button>
+              </div>
+            </div>
+            <div class="aside-box">
+              <span class="dossier-meta">Jump to Question (${list.length})</span>
+              <div class="q-nav-grid" style="margin-top:var(--space-sm);">
+                ${list.map((item, i) => {
+                  const ev = appState.mockSession.evaluations[item.id];
+                  const cls = i === idx ? `is-current` : ev ? (ev.status === `good` ? `is-good` : `is-practice`) : ``;
+                  return `<button type="button" class="q-dot ${cls}" onclick="goToMockQuestion(${i})">${i + 1}</button>`;
+                }).join(``)}
+              </div>
+            </div>
+          </aside>
+        </section>
+        ${renderFooterNav(`m7`, `m9`, `Next: Module 09 — Review & Homework`)}
+      `;
+    }
+    function setMockMode(mode) {
+      appState.mockSession.mode = mode;
+      appState.mockSession.index = 0;
+      saveAppState();
+      renderWorkspace();
+    }
+    function goToMockQuestion(i) {
+      stopSpeech();
+      appState.mockSession.index = Math.max(0, i);
+      saveAppState();
+      renderWorkspace();
+    }
+    function toggleMockIndo() {
+      appState.mockSession.hideIndo = !appState.mockSession.hideIndo;
+      saveAppState();
+      renderWorkspace();
+    }
+    function toggleMockFlag(qId) {
+      appState.flaggedQuestions[qId] = !appState.flaggedQuestions[qId];
+      saveAppState();
+      renderWorkspace();
+    }
+    function revealMockSuggested() {
+      const box = document.getElementById(`mock-suggested-box`);
+      if (box) box.classList.toggle(`hidden`);
+    }
+    function saveMockDraft(qId, val) {
+      appState.mockSession.answers[qId] = val;
+    }
+    function useMockExpression(type, qText) {
+      const fb = document.getElementById(`mock-expr-feedback`);
+      if (type === `repeat`) {
+        speakText(qText, false);
+        if (fb) {
+          fb.textContent = `Bagus! Anda memakai ungkapan sopan: "Could you repeat the question, please?" — Pewawancara mengulangi pertanyaan.`;
+          fb.className = `feedback-banner is-visible ok`;
+        }
+      } else {
+        speakText(qText, true);
+        if (fb) {
+          fb.textContent = `Bagus! Anda meminta pewawancara berbicara lebih pelan: "Could you speak more slowly, please?"`;
+          fb.className = `feedback-banner is-visible ok`;
+        }
+      }
+    }
+    function toggleMockSpeechInput(qId) {
+      const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!Rec) return;
+      if (isRecordingVoice && speechRecInstance) {
+        speechRecInstance.stop();
+        isRecordingVoice = false;
+        renderWorkspace();
+        return;
+      }
+      speechRecInstance = new Rec();
+      speechRecInstance.lang = `en-US`;
+      speechRecInstance.interimResults = false;
+      isRecordingVoice = true;
+      const btn = document.getElementById(`mic-btn`);
+      if (btn) btn.textContent = `Listening... Speak now`;
+      speechRecInstance.onresult = function (evt) {
+        const transcript = evt.results[0][0].transcript;
+        const box = document.getElementById(`mock-answer-box`);
+        if (box) {
+          box.value = transcript;
+          appState.mockSession.answers[qId] = transcript;
+        }
+        isRecordingVoice = false;
+        renderWorkspace();
+      };
+      speechRecInstance.onerror = function () {
+        isRecordingVoice = false;
+        renderWorkspace();
+      };
+      speechRecInstance.onend = function () {
+        isRecordingVoice = false;
+      };
+      speechRecInstance.start();
+    }
+    function evaluateA1Answer(q, rawText) {
+      const txt = rawText.trim();
+      const lower = txt.toLowerCase();
+      if (txt.length < 3) {
+        return {
+          status: `practice`,
+          headline: `Perlu Latihan Lagi — Jawaban masih terlalu singkat.`,
+          detail: `Coba tulis atau ucapkan kalimat lengkap sederhana (minimal 2–3 kata, misalnya "Yes, I can." atau "I am from Indonesia.").`,
+          grammarTip: ``
+        };
+      }
+      // Specific A1 grammar mistake checks from source material
+      let grammarTip = ``;
+      if (/\bdid\b[^.?!]*\bworked\b/i.test(lower)) {
+        grammarTip = `Perhatikan penggunaan "did". Setelah "did", gunakan kata kerja bentuk pertama ("work", bukan "worked").`;
+      } else if (/\bhelped\s+(repaired|changed|cleaned|checked|polished)\b/i.test(lower)) {
+        grammarTip = `Setelah "helped", gunakan kata kerja bentuk dasar tanpa -ed (Contoh: "I helped repair cars", bukan "helped repaired").`;
+      } else if (/\bi\s+(is|are)\b/i.test(lower)) {
+        grammarTip = `Gunakan "I am" (atau "I was" untuk masa lalu), bukan "I is" atau "I are".`;
+      }
+      // Relevance checking by question key (lenient, accepts honest personal answers!)
+      const k = q.key;
+      let relevant = false;
+      if (k === `intro`) relevant = /(name|from|experience|work|year)/i.test(lower);
+      else if (k === `origin`) relevant = /(indonesia|from|jakarta|java|sumatra|kalimantan|bali|sulawesi|city)/i.test(lower);
+      else if (k === `age`) relevant = /(\d+|years|old|twenty|thirty|forty)/i.test(lower);
+      else if (k === `marital` || k === `children` || k === `family_support`) relevant = /(yes|no|married|single|child|son|daughter|family|support)/i.test(lower);
+      else if (k === `education`) relevant = /(school|smk|sma|degree|bachelor|diploma|university|graduat|high)/i.test(lower);
+      else if (k.includes(`prev`) || k === `other_exp` || k === `describe_work`) relevant = /(work|was|at|for|year|from|to|help|mechanic|polish|car|factory|no|experience)/i.test(lower);
+      else if (k.includes(`curr`) || k === `still_working`) relevant = /(work|currently|am|not|now|repair|maintain|yes|no|year)/i.test(lower);
+      else if (k === `responsibilities`) relevant = /(check|repair|maintain|help|assemble|clean|work)/i.test(lower);
+      else if (k === `tools`) relevant = /(tool|screwdriver|wrench|drill|hammer|use)/i.test(lower);
+      else if (k === `company_know` || k === `job_know`) {
+        const comp = appState.profile.company || `Lear Corporation`;
+        if (comp === `Stellantis` && /car seat/i.test(lower) && !/stellantis|peugeot|opel|citroen|car parts/i.test(lower)) {
+          return {
+            status: `partial`,
+            headline: `Periksa Perusahaan Tujuan Anda!`,
+            detail: `Anda memilih target Stellantis, tetapi jawaban Anda menyebut "car seats" (produk Lear). Stellantis memproduksi mobil (Peugeot, Citroën, Opel).`,
+            grammarTip
+          };
+        }
+        relevant = /(lear|stellantis|seat|car|part|assemble|quality|safety|peugeot|opel|citroen|make)/i.test(lower);
+      }
+      else if (k === `why_slovakia` || k === `why_abroad`) relevant = /(slovakia|auto|skill|experience|international|work|learn|family|future)/i.test(lower);
+      else if ([`shifts_exp`, `pressure`, `stand`, `overtime`, `hours_48`, `learn_new`, `teamwork`, `rules`, `food_prod`, `cold_room`].includes(k)) {
+        relevant = /(yes|no|can|willing|ready|learn|follow|shift|pressure|stand|overtime|team|rule|however|never)/i.test(lower);
+      }
+      else if (k.includes(`salary`)) relevant = /(salary|rupiah|million|euro|eur|per month|\d+)/i.test(lower);
+      else if (k === `stay_duration`) relevant = /(contract|stay|willing|year|month|long)/i.test(lower);
+      else if (k === `height`) relevant = /(\d+|cm|centimeter|tall)/i.test(lower);
+      else if (k === `pray` || k === `any_questions`) relevant = /(yes|no|pray|focus|break|work|question|thank|when|start|shift|salary)/i.test(lower);
+      else relevant = txt.split(/\s+/).length >= 3;
+      if (relevant && !grammarTip) {
+        return {
+          status: `good`,
+          headline: `Bagus! Jawabanmu sudah sesuai dengan pertanyaan.`,
+          detail: `Kalimat Anda jelas, sopan, dan mudah dipahami oleh pewawancara level A1.`,
+          grammarTip: ``
+        };
+      }
+      if (relevant && grammarTip) {
+        return {
+          status: `partial`,
+          headline: `Sudah Bagus, hanya ada sedikit perbaikan tata bahasa.`,
+          detail: `Maksud jawabanmu sudah tepat dan bisa dipahami.`,
+          grammarTip
+        };
+      }
+      return {
+        status: `partial`,
+        headline: `Jawabanmu sudah mencoba menjawab, tetapi coba tambahkan kata kunci utama.`,
+        detail: `Perhatikan kembali arti pertanyaan dalam bahasa Indonesia dan klik "Reveal Suggested Answer" sebagai panduan pola kalimat.`,
+        grammarTip
+      };
+    }
+    function submitMockAnswer(qId, idx) {
+      const box = document.getElementById(`mock-answer-box`);
+      const text = box ? box.value : ``;
+      appState.mockSession.answers[qId] = text;
+      const q = MOCK_QUESTIONS.find(item => item.id === qId) || MOCK_QUESTIONS[0];
+      appState.mockSession.evaluations[qId] = evaluateA1Answer(q, text);
+      saveAppState();
+      renderWorkspace();
+    }
+    function resetMockSession(btn) {
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Click again to confirm reset`;
+        return;
+      }
+      btn.dataset.armed = `false`;
+      appState.mockSession = { mode: `full`, index: 0, hideIndo: false, answers: {}, evaluations: {} };
+      saveAppState();
+      renderWorkspace();
+    }
+    // -------------------------------------------------------------------------
+    // MODULE 9 — HOMEWORK, REVIEW & PRINTABLE SUMMARY
+    // -------------------------------------------------------------------------
+    function renderModule9() {
+      const hwTasks = [
+        [`hw1`, `Prepare a 30–45 second self-introduction.`, `Siapkan perkenalan diri 30–45 detik sesuai data asli Anda.`],
+        [`hw2`, `Prepare a one-minute explanation of previous work experience.`, `Siapkan penjelasan 1 menit tentang pekerjaan Anda sebelumnya.`],
+        [`hw3`, `Review automotive & tool vocabulary (screwdriver, wrench, drill, assemble, safety rules).`, `Ulangi kosa kata otomotif dan peralatan bengkel.`],
+        [`hw4`, `Practise answering the mock interview questions aloud.`, `Latih menjawab pertanyaan simulasi wawancara dengan suara keras.`],
+        [`hw5`, `Practise asking the interviewer to repeat or clarify a question.`, `Latih ungkapan meminta pewawancara mengulangi atau memperlambat bicara.`],
+        [`hw6`, `Practise explaining previous vs. current employment (worked vs. work).`, `Latih membedakan pekerjaan lama dan pekerjaan sekarang.`]
+      ];
+      const p = getPersonalizedAnswers();
+      const flaggedList = MOCK_QUESTIONS.filter(q =>
+        appState.flaggedQuestions[q.id] ||
+        (appState.mockSession.evaluations[q.id] && appState.mockSession.evaluations[q.id].status !== `good`)
+      );
+      const allEvals = Object.values(appState.mockSession.evaluations || {});
+      const goodCount = allEvals.filter(e => e.status === `good`).length;
+      return `
+        <section class="figure-card">
+          <div class="dossier-bar">
+            <span class="dossier-pill">MODULE 09 — FINAL REVIEW</span>
+            <span class="dossier-meta">Homework Checklist &amp; Study Summary</span>
+          </div>
+          <h2 class="section-head">Your Readiness Report &amp; Homework Plan</h2>
+          <p class="standfirst">Tinjau kembali soal yang masih perlu latihan, selesaikan daftar PR Anda, dan unduh ringkasan belajar.</p>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:var(--space-md);">
+            <button type="button" class="btn" onclick="exportStudySummary()">
+              <i data-lucide="download" aria-hidden="true" style="width:16px;height:16px;"></i> Download My Study Summary (.txt)
+            </button>
+            <button type="button" class="btn btn-secondary" onclick="printStudySheet()">
+              <i data-lucide="printer" aria-hidden="true" style="width:16px;height:16px;"></i> Print Study Sheet
+            </button>
+            <button type="button" class="btn btn-secondary" onclick="resetAllProgress(this)">
+              Reset All Progress
+            </button>
+          </div>
+        </section>
+        <section class="two-col">
+          <div class="figure-card">
+            <h3 class="sub-head">Homework Checklist (Tugas Mandiri)</h3>
+            <div>
+              ${hwTasks.map(t => {
+                const checked = !!appState.homework[t[0]];
+                return `<label class="hw-row">
+                  <input type="checkbox" ${checked ? `checked` : ``} onchange="toggleHomework('${t[0]}')">
+                  <span><strong>${escapeHtml(t[1])}</strong><br><span class="qa-id">${escapeHtml(t[2])}</span></span>
+                </label>`;
+              }).join(``)}
+            </div>
+          </div>
+          <div class="aside-box">
+            <h3 class="sub-head">Mock Interview Summary</h3>
+            <div class="quick-row"><span class="quick-label">Questions Answered</span><span class="quick-val">${allEvals.length} / 40</span></div>
+            <div class="quick-row"><span class="quick-label">Clear / Acceptable</span><span class="quick-val" style="color:var(--positive);">${goodCount}</span></div>
+            <div class="quick-row"><span class="quick-label">Target Company</span><span class="quick-val">${escapeHtml(p.comp)}</span></div>
+            <div style="margin-top:var(--space-md);">
+              <strong style="font-size:0.9rem;">Questions to Review (${flaggedList.length}):</strong>
+              ${flaggedList.length === 0
+                ? `<p class="qa-id">Belum ada soal yang ditandai. Tandai soal sulit di Modul 1–8 agar muncul di sini.</p>`
+                : `<ul style="margin:0.5rem 0 0;padding-left:1.2rem;font-size:0.88rem;display:grid;gap:0.35rem;">
+                    ${flaggedList.slice(0, 10).map(q => `<li>${escapeHtml(q.en)} <button type="button" class="btn btn-secondary btn-sm" style="min-height:26px;padding:0.15rem 0.45rem;" onclick="jumpToReviewMock('${q.id}')">Practice</button></li>`).join(``)}
+                  </ul>`
+              }
+            </div>
+          </div>
+        </section>
+        <section class="figure-card">
+          <h3 class="sub-head">Quick Reference Cheat-Sheet (Ringkasan Pola &amp; Kosa Kata)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Topic</th><th>Your Personalized Answer / Pattern</th></tr></thead>
+              <tbody>
+                <tr><td>Self Introduction</td><td>My name is ${escapeHtml(p.name)}. I am from Indonesia. I am ${escapeHtml(p.age)} years old.</td></tr>
+                <tr><td>Previous Job</td><td>I worked at ${escapeHtml(p.prevComp)} as a ${escapeHtml(p.prevJob)} for ${escapeHtml(p.prevYears)} years (${escapeHtml(p.prevDates)}).</td></tr>
+                <tr><td>Current Status</td><td>${escapeHtml(p.currWorkingEn)}</td></tr>
+                <tr><td>Company Knowledge</td><td>${escapeHtml(p.companyKnowEn)}</td></tr>
+                <tr><td>Tools</td><td>I use basic tools, such as a screwdriver, wrench, and drill.</td></tr>
+                <tr><td>Salary</td><td>Previous: ${escapeHtml(p.prevSal)} · Expected: ${escapeHtml(p.expSal)}</td></tr>
+                <tr><td>Polite Help</td><td>Could you repeat the question, please? / Could you speak more slowly, please?</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        ${renderFooterNav(`m8`, `home`, `Back to Course Dashboard`)}
+      `;
+    }
+    function toggleHomework(hwId) {
+      appState.homework[hwId] = !appState.homework[hwId];
+      saveAppState();
+      renderNavigation();
+    }
+    function jumpToReviewMock(qId) {
+      const idx = MOCK_QUESTIONS.findIndex(q => q.id === qId);
+      appState.mockSession.mode = `full`;
+      appState.mockSession.index = idx >= 0 ? idx : 0;
+      navigateTo(`m8`);
+    }
+    function exportStudySummary() {
+      const p = getPersonalizedAnswers();
+      const lines = [
+        `ENGLISH JOB INTERVIEW PREPARATION — SLOVAKIA (A1)`,
+        `===================================================`,
+        `Name: ${p.name}`,
+        `Target Company: ${p.comp} | Position: ${appState.profile.position || `Assembly Worker`}`,
+        ``,
+        `1. INTRODUCING YOURSELF`,
+        `- My name is ${p.name}. I am from Indonesia. I am ${p.age} years old.`,
+        `- Marital / Children: ${p.maritalEn} ${p.childEn}`,
+        `- Education: I have a ${p.edu}.`,
+        ``,
+        `2. WORK EXPERIENCE (PAST VS PRESENT)`,
+        `- Previous: I worked at ${p.prevComp} as a ${p.prevJob} for ${p.prevYears} years (${p.prevDates}).`,
+        `- Current: ${p.currWorkingEn}`,
+        `- Grammar Rule: After "did", use base verb ("Where did you work?"). After "helped", use base verb ("I helped repair cars.").`,
+        ``,
+        `3. COMPANY & TOOLS`,
+        `- ${p.companyKnowEn}`,
+        `- Tools: screwdriver (obeng), wrench (kunci pas), drill (bor).`,
+        ``,
+        `4. JOB READINESS`,
+        `- Yes, I can work in shifts, work under pressure, stand for a long time, and follow company rules.`,
+        `- If no experience: "No, I don't. However, I am willing to learn."`,
+        ``,
+        `5. SALARY & SLOVAKIA`,
+        `- Previous salary: ${p.prevSal}`,
+        `- Expected salary: ${p.expSal}`,
+        `- Height: I am ${p.height} centimeters tall.`,
+        `- Why Slovakia: Slovakia is famous for its automotive industry. I want to work there to improve my skills and gain international work experience.`,
+        ``,
+        `6. USEFUL EXPRESSIONS`,
+        `- Could you repeat the question, please?`,
+        `- Could you speak more slowly, please?`,
+        `- Let me think for a moment.`,
+        `- Thank you for the opportunity.`
+      ];
+      const content = lines.join(`\n`);
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `slovakia_interview_study_summary.txt`
+        });
+      } else {
+        const blob = new Blob([content], { type: `text/plain` });
+        const a = document.createElement(`a`);
+        a.href = URL.createObjectURL(blob);
+        a.download = `slovakia_interview_study_summary.txt`;
+        a.click();
+      }
+    }
+    function printStudySheet() {
+      window.print();
+    }
+    function resetAllProgress(btn) {
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Click again to reset all progress`;
+        return;
+      }
+      btn.dataset.armed = `false`;
+      appState.completedActivities = {};
+      appState.activityScores = {};
+      appState.practicedQuestions = {};
+      appState.flaggedQuestions = {};
+      appState.homework = {};
+      appState.mockSession = { mode: `full`, index: 0, hideIndo: false, answers: {}, evaluations: {} };
+      saveAppState();
+      renderNavigation();
+      renderWorkspace();
+    }
+    // =========================================================================
+    // BOOTSTRAP
+    // =========================================================================
+    async function initApp() {
+      await loadInitialState();
+      updateHeaderSummary();
+      renderNavigation();
+      renderWorkspace();
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+    initApp();
+  </script>
+</body>
+</html>
+Displaying Slovakian_Job_Interview_English_Learning_Platform.html.
